@@ -1,0 +1,84 @@
+Source,Pin,Destination,Pin,Net,Confidence,Status,Measured ohms,Notes
+P1,1,F1,2,H_RAW,HIGH,inferred,,check both polarities
+P1,1,D1,2,H_RAW,MEDIUM,inferred,,check both polarities
+P1,1,JK2,5,H_RAW,MEDIUM,inferred,,check both polarities
+P1,2,Q4,1,M_RET,MEDIUM,inferred,,check both polarities
+P1,2,J1,4,M_RET,MEDIUM,inferred,,check both polarities
+F1,1,J1,7,H_BAT,HIGH,inferred,,check both polarities
+D1,1,D1,3,M_DPAIR,MEDIUM,inferred,,check both polarities
+Q4,3,TP1,1,M_Q4_CTL,MEDIUM,inferred,,check both polarities
+Q4,3,Q1,3,M_Q4_CTL,MEDIUM,inferred,,check both polarities
+U1,2,R4,1,M_IN4,MEDIUM,inferred,,check both polarities
+U1,2,C9,2,M_IN4,MEDIUM,inferred,,check both polarities
+U1,3,R3,1,M_IN3,MEDIUM,inferred,,check both polarities
+U1,3,C8,2,M_IN3,MEDIUM,inferred,,check both polarities
+U1,7,R15,1,M_FI_SRC,MEDIUM,inferred,,check both polarities
+U1,8,R14,1,M_BI_SRC,MEDIUM,inferred,,check both polarities
+U1,9,R12,2,M_DR12,MEDIUM,inferred,,check both polarities
+U1,10,R11,2,M_DR11,MEDIUM,inferred,,check both polarities
+U1,11,R10,1,M_R10,MEDIUM,inferred,,check both polarities
+U1,13,R8,1,M_R8,MEDIUM,inferred,,check both polarities
+Q1,1,R10,2,M_Q1_IN,MEDIUM,inferred,,check both polarities
+R8,2,JK1,4,M_T1,MEDIUM,inferred,,check both polarities
+U2,4,C6,1,M_RF_V,MEDIUM,inferred,,check both polarities
+U2,5,Y1,1,M_X1,MEDIUM,inferred,,check both polarities
+U2,5,C12,1,M_X1,MEDIUM,inferred,,check both polarities
+U2,6,R6,2,M_X2,MEDIUM,inferred,,check both polarities
+U2,7,C6,2,M_RF_G,MEDIUM,inferred,,check both polarities
+U2,7,C12,2,M_RF_G,MEDIUM,inferred,,check both polarities
+U2,7,C13,2,M_RF_G,MEDIUM,inferred,,check both polarities
+U2,8,AE1,1,M_ANT,MEDIUM,inferred,,check both polarities
+Y1,2,R6,1,M_YL,MEDIUM,inferred,,check both polarities
+Y1,2,C13,1,M_YL,MEDIUM,inferred,,check both polarities
+U4,1,R14,2,H_BI,HIGH,inferred,,check both polarities
+U4,2,R15,2,H_FI,HIGH,inferred,,check both polarities
+U4,3,C16,1,M_U4_G,MEDIUM,inferred,,check both polarities
+U4,4,C16,2,M_U4_V,MEDIUM,inferred,,check both polarities
+U4,5,U4,6,H_WHITE_R,HIGH,inferred,,check both polarities
+U4,5,J2,2,H_WHITE_R,HIGH,inferred,,check both polarities
+U4,5,C17,2,H_WHITE_R,MEDIUM,inferred,,check both polarities
+U4,7,U4,8,H_WHITE_L,HIGH,inferred,,check both polarities
+U4,7,J2,1,H_WHITE_L,HIGH,inferred,,check both polarities
+U4,7,C17,1,H_WHITE_L,MEDIUM,inferred,,check both polarities
+JK1,1,Q2,3,M_K1,MEDIUM,inferred,,check both polarities
+JK1,2,JK2,1,M_COIL,MEDIUM,inferred,,check both polarities
+JK1,3,M1,1,M_M1_V,MEDIUM,inferred,,check both polarities
+JK1,3,C15,2,M_M1_V,MEDIUM,inferred,,check both polarities
+JK2,2,Q3,3,M_K2,MEDIUM,inferred,,check both polarities
+JK2,3,M1,2,M_M1_H,MEDIUM,inferred,,check both polarities
+JK2,3,C15,1,M_M1_H,MEDIUM,inferred,,check both polarities
+Q2,1,R12,1,M_BASE2,MEDIUM,inferred,,check both polarities
+Q3,1,R11,1,M_BASE3,MEDIUM,inferred,,check both polarities
+R2,1,C7,2,M_IN2,MEDIUM,inferred,,check both polarities
+C3,1,?,?,Pad_A,UNKNOWN,untraced,,open in drawing only
+C3,2,?,?,Pad_B,UNKNOWN,untraced,,open in drawing only
+C7,1,?,?,L,UNKNOWN,untraced,,open in drawing only
+C8,1,?,?,L,UNKNOWN,untraced,,open in drawing only
+C9,1,?,?,L,UNKNOWN,untraced,,open in drawing only
+J1,1,?,?,H/L,UNKNOWN,untraced,,open in drawing only
+J1,5,?,?,ROCK,UNKNOWN,untraced,,open in drawing only
+J1,3,?,?,S/B,UNKNOWN,untraced,,open in drawing only
+J1,2,?,?,S/F,UNKNOWN,untraced,,open in drawing only
+J1,6,?,?,VDD,UNKNOWN,untraced,,open in drawing only
+JK1,5,?,?,NC,UNKNOWN,untraced,,open in drawing only
+JK2,4,?,?,NO,UNKNOWN,untraced,,open in drawing only
+Q1,2,?,?,Lower_L,UNKNOWN,untraced,,open in drawing only
+Q2,2,?,?,Pair_R,UNKNOWN,untraced,,open in drawing only
+Q3,2,?,?,Pair_R,UNKNOWN,untraced,,open in drawing only
+Q4,2,?,?,Rear_B,UNKNOWN,untraced,,open in drawing only
+R2,2,?,?,R,UNKNOWN,untraced,,open in drawing only
+R3,2,?,?,R,UNKNOWN,untraced,,open in drawing only
+R4,2,?,?,R,UNKNOWN,untraced,,open in drawing only
+U1,1,?,?,1,UNKNOWN,untraced,,open in drawing only
+U1,4,?,?,4,UNKNOWN,untraced,,open in drawing only
+U1,5,?,?,5,UNKNOWN,untraced,,open in drawing only
+U1,6,?,?,6,UNKNOWN,untraced,,open in drawing only
+U1,12,?,?,12,UNKNOWN,untraced,,open in drawing only
+U1,14,?,?,14,UNKNOWN,untraced,,open in drawing only
+U2,1,?,?,CSN,UNKNOWN,untraced,,open in drawing only
+U2,3,?,?,DATA,UNKNOWN,untraced,,open in drawing only
+U2,2,?,?,SCK,UNKNOWN,untraced,,open in drawing only
+U3,2,?,?,Center,UNKNOWN,untraced,,open in drawing only
+U3,1,?,?,Left,UNKNOWN,untraced,,open in drawing only
+U3,3,?,?,Right,UNKNOWN,untraced,,open in drawing only
+U3,4,?,?,Tab,UNKNOWN,untraced,,open in drawing only

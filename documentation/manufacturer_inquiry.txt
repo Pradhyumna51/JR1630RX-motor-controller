@@ -1,0 +1,43 @@
+English:
+
+Subject: Technical Inquiry – JR1630RX (Red 7-Contact Header, 20170811) Documentation & SDK
+
+Hello,
+
+We are working with an original JR1630RX receiver board (green PCB, red seven-contact header, U2 marked XN297LBW, apparent date code 20170811).
+
+Could you please provide any publicly available or standard support information for the following:
+1. Part identification / datasheet for U1
+2. Type of rewritable memory used (if applicable)
+3. Official SDK or development tools
+4. Safe programming / flashing documentation
+5. Official recovery or factory firmware image
+
+We are only requesting standard technical documentation and authorized recovery resources. Thank you for your time and assistance.
+
+Best regards,
+[Your Name]
+
+---
+
+Simplified Chinese:
+
+主题：技术咨询 – JR1630RX（红色7针接口版，20170811）文档与SDK
+
+您好：
+
+我们目前正在维护/使用一款原装 JR1630RX 接收板（绿色PCB，红色7针接口，U2芯片丝印为 XN297LBW，板上日期标识疑似为 20170811）。
+
+请问是否可以提供以下标准技术支持资料：
+1. U1 芯片的型号标识或数据手册
+2. 可重写存储器类型（如适用）
+3. 官方 SDK 或开发工具
+4. 安全烧录/编程说明文档
+5. 官方恢复镜像或出厂固件
+
+我们仅咨询常规技术文档及官方授权的恢复资源。感谢您的时间与支持！
+
+此致
+敬礼！
+[您的姓名]
+

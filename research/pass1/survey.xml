@@ -1,0 +1,1557 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>schematics/JR1630RX.kicad_sch</source>
+    <date>2026-12-28T18:49:38</date>
+    <tool>Eeschema 10.0.3</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>JR1630RX.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/power_supply/" tstamps="/8fea040d-9778-54ce-8c57-50ab9e1f1c8f/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>power_supply.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/control_logic/" tstamps="/3a852f09-934a-59a7-9dd9-6aa90f172229/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>control_logic.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/rf_section/" tstamps="/67581b10-40fe-53d8-abdb-8fadaa6d2eb0/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>rf_section.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/motor_driver/" tstamps="/202886fb-2631-555d-8f81-8e9632db25fe/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>motor_driver.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/relay_section/" tstamps="/baabe601-6985-5aff-a0e7-956fdd7258e2/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>relay_section.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C3">
+      <value>47 / 10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="C3" description=""/>
+      <property name="Sheetname" value="power_supply"/>
+      <property name="Sheetfile" value="power_supply.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/power_supply/" tstamps="/8fea040d-9778-54ce-8c57-50ab9e1f1c8f/"/>
+      <tstamps>28cd4b85-bdd4-536c-9a6a-4b26a2884ed5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>Sink device</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="D1" description=""/>
+      <property name="Sheetname" value="power_supply"/>
+      <property name="Sheetfile" value="power_supply.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/power_supply/" tstamps="/8fea040d-9778-54ce-8c57-50ab9e1f1c8f/"/>
+      <tstamps>e5c0835a-d054-52de-a623-3ce6b8366876</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>Disk / unknown</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="F1" description=""/>
+      <property name="Sheetname" value="power_supply"/>
+      <property name="Sheetfile" value="power_supply.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/power_supply/" tstamps="/8fea040d-9778-54ce-8c57-50ab9e1f1c8f/"/>
+      <tstamps>7d8f9294-c757-5729-a2ec-61df8ee33563</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P1">
+      <value>Input blades</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="P1" description=""/>
+      <property name="Sheetname" value="power_supply"/>
+      <property name="Sheetfile" value="power_supply.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/power_supply/" tstamps="/8fea040d-9778-54ce-8c57-50ab9e1f1c8f/"/>
+      <tstamps>01e70eb5-be38-5bb5-905e-c607cf4c9c60</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q4">
+      <value>Power device</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="Q4" description=""/>
+      <property name="Sheetname" value="power_supply"/>
+      <property name="Sheetfile" value="power_supply.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/power_supply/" tstamps="/8fea040d-9778-54ce-8c57-50ab9e1f1c8f/"/>
+      <tstamps>be7f7a2d-3bdb-5ab2-ac8f-48e7dceeb7a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>Via 716 x 1161</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="TP1" description=""/>
+      <property name="Sheetname" value="power_supply"/>
+      <property name="Sheetfile" value="power_supply.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/power_supply/" tstamps="/8fea040d-9778-54ce-8c57-50ab9e1f1c8f/"/>
+      <tstamps>5bd7796d-11a8-5021-9ce0-b231c5637106</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>Regulator candidate</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="U3" description=""/>
+      <property name="Sheetname" value="power_supply"/>
+      <property name="Sheetfile" value="power_supply.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/power_supply/" tstamps="/8fea040d-9778-54ce-8c57-50ab9e1f1c8f/"/>
+      <tstamps>63f6183a-3520-570a-9f5f-b0a3289d6258</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Red harness</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="J1" description=""/>
+      <property name="Sheetname" value="control_logic"/>
+      <property name="Sheetfile" value="control_logic.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/control_logic/" tstamps="/3a852f09-934a-59a7-9dd9-6aa90f172229/"/>
+      <tstamps>402fad1e-3daa-5350-82f0-3048fa84d3a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>SOT23</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="Q1" description=""/>
+      <property name="Sheetname" value="control_logic"/>
+      <property name="Sheetfile" value="control_logic.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/control_logic/" tstamps="/3a852f09-934a-59a7-9dd9-6aa90f172229/"/>
+      <tstamps>23715a7c-b34f-56e3-8252-bc3919c0434d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>103</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="R8" description=""/>
+      <property name="Sheetname" value="control_logic"/>
+      <property name="Sheetfile" value="control_logic.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/control_logic/" tstamps="/3a852f09-934a-59a7-9dd9-6aa90f172229/"/>
+      <tstamps>8d7a5b26-745d-5d76-87ec-53280dfd3513</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>102</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="R10" description=""/>
+      <property name="Sheetname" value="control_logic"/>
+      <property name="Sheetfile" value="control_logic.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/control_logic/" tstamps="/3a852f09-934a-59a7-9dd9-6aa90f172229/"/>
+      <tstamps>b3139d5c-f378-5895-b90c-d024ced36d43</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>Unmarked SOP14</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="U1" description=""/>
+      <property name="Sheetname" value="control_logic"/>
+      <property name="Sheetfile" value="control_logic.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/control_logic/" tstamps="/3a852f09-934a-59a7-9dd9-6aa90f172229/"/>
+      <tstamps>7841fd45-2bea-50d4-9cf3-744468366d9d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="AE1">
+      <value>Edge wire candidate</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="AE1" description=""/>
+      <property name="Sheetname" value="rf_section"/>
+      <property name="Sheetfile" value="rf_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/rf_section/" tstamps="/67581b10-40fe-53d8-abdb-8fadaa6d2eb0/"/>
+      <tstamps>55447d60-714b-590c-b4d2-60cd4fd1351f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>Bypass candidate</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="C6" description=""/>
+      <property name="Sheetname" value="rf_section"/>
+      <property name="Sheetfile" value="rf_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/rf_section/" tstamps="/67581b10-40fe-53d8-abdb-8fadaa6d2eb0/"/>
+      <tstamps>ebba15e4-5cbc-5e46-bf19-d282a2d9a3cd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>Load candidate</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="C12" description=""/>
+      <property name="Sheetname" value="rf_section"/>
+      <property name="Sheetfile" value="rf_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/rf_section/" tstamps="/67581b10-40fe-53d8-abdb-8fadaa6d2eb0/"/>
+      <tstamps>60e6af0f-e2b5-5892-95de-0e2d75823622</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>Load candidate</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="C13" description=""/>
+      <property name="Sheetname" value="rf_section"/>
+      <property name="Sheetfile" value="rf_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/rf_section/" tstamps="/67581b10-40fe-53d8-abdb-8fadaa6d2eb0/"/>
+      <tstamps>dc2abd99-5ecb-5b28-8622-7e3743662ccd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>511 candidate</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="R6" description=""/>
+      <property name="Sheetname" value="rf_section"/>
+      <property name="Sheetfile" value="rf_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/rf_section/" tstamps="/67581b10-40fe-53d8-abdb-8fadaa6d2eb0/"/>
+      <tstamps>2d2cb4b8-f893-50e8-803f-54d2461d0d86</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>XN297LBW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="U2" description=""/>
+      <property name="Sheetname" value="rf_section"/>
+      <property name="Sheetfile" value="rf_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/rf_section/" tstamps="/67581b10-40fe-53d8-abdb-8fadaa6d2eb0/"/>
+      <tstamps>4d031927-b09c-5ded-87fe-d8c8a71e7714</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y1">
+      <value>Frequency open</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="Y1" description=""/>
+      <property name="Sheetname" value="rf_section"/>
+      <property name="Sheetfile" value="rf_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/rf_section/" tstamps="/67581b10-40fe-53d8-abdb-8fadaa6d2eb0/"/>
+      <tstamps>166e0c14-667b-5f86-bad7-f1a0260eb38e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>Bypass candidate</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="C16" description=""/>
+      <property name="Sheetname" value="motor_driver"/>
+      <property name="Sheetfile" value="motor_driver.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/motor_driver/" tstamps="/202886fb-2631-555d-8f81-8e9632db25fe/"/>
+      <tstamps>fb899cbc-7cdc-5ae8-b764-7d83b66736e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>Suppression candidate</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="C17" description=""/>
+      <property name="Sheetname" value="motor_driver"/>
+      <property name="Sheetfile" value="motor_driver.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/motor_driver/" tstamps="/202886fb-2631-555d-8f81-8e9632db25fe/"/>
+      <tstamps>852cec79-3ca2-51b2-b036-14dcd85297c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>White / field ID</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="J2" description=""/>
+      <property name="Sheetname" value="motor_driver"/>
+      <property name="Sheetfile" value="motor_driver.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/motor_driver/" tstamps="/202886fb-2631-555d-8f81-8e9632db25fe/"/>
+      <tstamps>5d8df57f-0183-57af-9b35-9c4e681a5c83</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>102</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="R14" description=""/>
+      <property name="Sheetname" value="motor_driver"/>
+      <property name="Sheetfile" value="motor_driver.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/motor_driver/" tstamps="/202886fb-2631-555d-8f81-8e9632db25fe/"/>
+      <tstamps>3b50d751-22e5-5119-87b9-e33139dc8ec3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>102</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="R15" description=""/>
+      <property name="Sheetname" value="motor_driver"/>
+      <property name="Sheetfile" value="motor_driver.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/motor_driver/" tstamps="/202886fb-2631-555d-8f81-8e9632db25fe/"/>
+      <tstamps>dbaa3c35-e0c9-5e35-953c-1becdd2806c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TA6586 candidate</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="U4" description=""/>
+      <property name="Sheetname" value="motor_driver"/>
+      <property name="Sheetfile" value="motor_driver.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/motor_driver/" tstamps="/202886fb-2631-555d-8f81-8e9632db25fe/"/>
+      <tstamps>47145168-45cc-52a4-8c95-d41f5cd48230</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>0.33u NP</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="C15" description=""/>
+      <property name="Sheetname" value="relay_section"/>
+      <property name="Sheetfile" value="relay_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/relay_section/" tstamps="/baabe601-6985-5aff-a0e7-956fdd7258e2/"/>
+      <tstamps>e2584aba-640c-56c3-b119-7e3a32d7c4f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JK1">
+      <value>SARM-S-112D4</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="JK1" description=""/>
+      <property name="Sheetname" value="relay_section"/>
+      <property name="Sheetfile" value="relay_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/relay_section/" tstamps="/baabe601-6985-5aff-a0e7-956fdd7258e2/"/>
+      <tstamps>c778bdda-06cb-5f96-ab39-2b8f1ca6efc7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JK2">
+      <value>SARM-S-112D4 probable</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="JK2" description=""/>
+      <property name="Sheetname" value="relay_section"/>
+      <property name="Sheetfile" value="relay_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/relay_section/" tstamps="/baabe601-6985-5aff-a0e7-956fdd7258e2/"/>
+      <tstamps>44be5279-f2b6-5c7e-b265-a3c4d532e831</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="M1">
+      <value>Blade pair</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="M1" description=""/>
+      <property name="Sheetname" value="relay_section"/>
+      <property name="Sheetfile" value="relay_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/relay_section/" tstamps="/baabe601-6985-5aff-a0e7-956fdd7258e2/"/>
+      <tstamps>ae99ce33-57a9-59bc-ba6a-27a277d1a52a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>SOT23</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="Q2" description=""/>
+      <property name="Sheetname" value="relay_section"/>
+      <property name="Sheetfile" value="relay_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/relay_section/" tstamps="/baabe601-6985-5aff-a0e7-956fdd7258e2/"/>
+      <tstamps>ea033339-0228-5eb0-945f-c5a4fd97d07c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>SOT23</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Survey" part="Q3" description=""/>
+      <property name="Sheetname" value="relay_section"/>
+      <property name="Sheetfile" value="relay_section.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_board"/>
+      <sheetpath names="/relay_section/" tstamps="/baabe601-6985-5aff-a0e7-956fdd7258e2/"/>
+      <tstamps>defa65df-bf2c-5db8-9627-3c1a99fcd335</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Survey" part="AE1">
+      <fields>
+        <field name="Reference">AE</field>
+        <field name="Value">Edge wire candidate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Feed" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="C12">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Load candidate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="C13">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Load candidate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="C15">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">0.33u NP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="C16">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Bypass candidate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="L" type="passive"/>
+        <pin num="2" name="R" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="C17">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Suppression candidate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="L" type="passive"/>
+        <pin num="2" name="R" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="C3">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">47 / 10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Pad_A" type="passive"/>
+        <pin num="2" name="Pad_B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="C6">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Bypass candidate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="D1">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Sink device</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Rear_A" type="passive"/>
+        <pin num="2" name="Rear_B" type="passive"/>
+        <pin num="3" name="Rear_C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="F1">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Disk / unknown</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="near_J1" type="passive"/>
+        <pin num="2" name="far_J1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Red harness</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="H/L" type="passive"/>
+        <pin num="2" name="S/F" type="passive"/>
+        <pin num="3" name="S/B" type="passive"/>
+        <pin num="4" name="VSS" type="passive"/>
+        <pin num="5" name="ROCK" type="passive"/>
+        <pin num="6" name="VDD" type="passive"/>
+        <pin num="7" name="+BAT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">White / field ID</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Left" type="passive"/>
+        <pin num="2" name="Right" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="JK1">
+      <fields>
+        <field name="Reference">JK</field>
+        <field name="Value">SARM-S-112D4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Coil_L" type="passive"/>
+        <pin num="2" name="Coil_R" type="passive"/>
+        <pin num="3" name="COM" type="passive"/>
+        <pin num="4" name="NO" type="passive"/>
+        <pin num="5" name="NC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="JK2">
+      <fields>
+        <field name="Reference">JK</field>
+        <field name="Value">SARM-S-112D4 probable</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Coil_L" type="passive"/>
+        <pin num="2" name="Coil_R" type="passive"/>
+        <pin num="3" name="COM" type="passive"/>
+        <pin num="4" name="NO" type="passive"/>
+        <pin num="5" name="NC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="M1">
+      <fields>
+        <field name="Reference">M</field>
+        <field name="Value">Blade pair</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Vertical" type="passive"/>
+        <pin num="2" name="Horizontal" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="P1">
+      <fields>
+        <field name="Reference">P</field>
+        <field name="Value">Input blades</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PLUS" type="passive"/>
+        <pin num="2" name="MINUS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="Q1">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">SOT23</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="Q2">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">SOT23</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Pair_L" type="passive"/>
+        <pin num="2" name="Pair_R" type="passive"/>
+        <pin num="3" name="Single" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="Q3">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">SOT23</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Pair_L" type="passive"/>
+        <pin num="2" name="Pair_R" type="passive"/>
+        <pin num="3" name="Single" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="Q4">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Power device</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Rear_A" type="passive"/>
+        <pin num="2" name="Rear_B" type="passive"/>
+        <pin num="3" name="Rear_C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="R10">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">102</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Left" type="passive"/>
+        <pin num="2" name="Right" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="R14">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">102</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Via" type="passive"/>
+        <pin num="2" name="IC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="R15">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">102</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Via" type="passive"/>
+        <pin num="2" name="IC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="R6">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">511 candidate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="R8">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">103</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Left" type="passive"/>
+        <pin num="2" name="Right" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="TP1">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">Via 716 x 1161</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Via" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Unmarked SOP14</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="9" name="9" type="passive"/>
+        <pin num="10" name="10" type="passive"/>
+        <pin num="11" name="11" type="passive"/>
+        <pin num="12" name="12" type="passive"/>
+        <pin num="13" name="13" type="passive"/>
+        <pin num="14" name="14" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="U2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">XN297LBW</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CSN" type="passive"/>
+        <pin num="2" name="SCK" type="passive"/>
+        <pin num="3" name="DATA" type="passive"/>
+        <pin num="4" name="VDD" type="passive"/>
+        <pin num="5" name="XC1" type="passive"/>
+        <pin num="6" name="XC2" type="passive"/>
+        <pin num="7" name="VSS" type="passive"/>
+        <pin num="8" name="ANT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="U3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Regulator candidate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Left" type="passive"/>
+        <pin num="2" name="Center" type="passive"/>
+        <pin num="3" name="Right" type="passive"/>
+        <pin num="4" name="Tab" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="U4">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TA6586 candidate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BI" type="passive"/>
+        <pin num="2" name="FI" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="VCC" type="passive"/>
+        <pin num="5" name="FO" type="passive"/>
+        <pin num="6" name="FO" type="passive"/>
+        <pin num="7" name="BO" type="passive"/>
+        <pin num="8" name="BO" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Survey" part="Y1">
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">Frequency open</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="Right" type="passive"/>
+        <pin num="2" name="Left" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Survey">
+      <uri>${KIPRJMOD}/Survey.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="H_BAT" class="Default">
+      <node ref="F1" pin="1" pinfunction="near_J1_1" pintype="passive"/>
+      <node ref="J1" pin="7" pinfunction="+BAT_7" pintype="passive"/>
+    </net>
+    <net code="2" name="H_BI" class="Default">
+      <node ref="R14" pin="2" pinfunction="IC_2" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="BI_1" pintype="passive"/>
+    </net>
+    <net code="3" name="H_FI" class="Default">
+      <node ref="R15" pin="2" pinfunction="IC_2" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="FI_2" pintype="passive"/>
+    </net>
+    <net code="4" name="H_RAW" class="Default">
+      <node ref="F1" pin="2" pinfunction="far_J1_2" pintype="passive"/>
+      <node ref="P1" pin="1" pinfunction="PLUS_1" pintype="passive"/>
+    </net>
+    <net code="5" name="H_WHITE_L" class="Default">
+      <node ref="C17" pin="1" pinfunction="L_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Left_1" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="BO_7" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="BO_8" pintype="passive"/>
+    </net>
+    <net code="6" name="H_WHITE_R" class="Default">
+      <node ref="C17" pin="2" pinfunction="R_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Right_2" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="FO_5" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="FO_6" pintype="passive"/>
+    </net>
+    <net code="7" name="M_ANT" class="Default">
+      <node ref="AE1" pin="1" pinfunction="Feed_1" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="ANT_8" pintype="passive"/>
+    </net>
+    <net code="8" name="M_BI_SRC" class="Default">
+      <node ref="R14" pin="1" pinfunction="Via_1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="8_8" pintype="passive"/>
+    </net>
+    <net code="9" name="M_COIL" class="Default">
+      <node ref="JK1" pin="2" pinfunction="Coil_R_2" pintype="passive"/>
+      <node ref="JK2" pin="1" pinfunction="Coil_L_1" pintype="passive"/>
+    </net>
+    <net code="10" name="M_DPAIR" class="Default">
+      <node ref="D1" pin="1" pinfunction="Rear_A_1" pintype="passive"/>
+      <node ref="D1" pin="3" pinfunction="Rear_C_3" pintype="passive"/>
+    </net>
+    <net code="11" name="M_FI_SRC" class="Default">
+      <node ref="R15" pin="1" pinfunction="Via_1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="7_7" pintype="passive"/>
+    </net>
+    <net code="12" name="M_K1" class="Default">
+      <node ref="JK1" pin="1" pinfunction="Coil_L_1" pintype="passive"/>
+      <node ref="Q3" pin="3" pinfunction="Single_3" pintype="passive"/>
+    </net>
+    <net code="13" name="M_K2" class="Default">
+      <node ref="JK2" pin="2" pinfunction="Coil_R_2" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="Single_3" pintype="passive"/>
+    </net>
+    <net code="14" name="M_M1_H" class="Default">
+      <node ref="C15" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="JK2" pin="3" pinfunction="COM_3" pintype="passive"/>
+      <node ref="M1" pin="2" pinfunction="Horizontal_2" pintype="passive"/>
+    </net>
+    <net code="15" name="M_M1_V" class="Default">
+      <node ref="C15" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="JK1" pin="3" pinfunction="COM_3" pintype="passive"/>
+      <node ref="M1" pin="1" pinfunction="Vertical_1" pintype="passive"/>
+    </net>
+    <net code="16" name="M_Q4_CTL" class="Default">
+      <node ref="Q4" pin="3" pinfunction="Rear_C_3" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="Via_1" pintype="passive"/>
+    </net>
+    <net code="17" name="M_R8" class="Default">
+      <node ref="R8" pin="1" pinfunction="Left_1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="13_13" pintype="passive"/>
+    </net>
+    <net code="18" name="M_R10" class="Default">
+      <node ref="R10" pin="1" pinfunction="Left_1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="11_11" pintype="passive"/>
+    </net>
+    <net code="19" name="M_RET" class="Default">
+      <node ref="J1" pin="4" pinfunction="VSS_4" pintype="passive"/>
+      <node ref="P1" pin="2" pinfunction="MINUS_2" pintype="passive"/>
+    </net>
+    <net code="20" name="M_RF_G" class="Default">
+      <node ref="C12" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="C13" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="VSS_7" pintype="passive"/>
+    </net>
+    <net code="21" name="M_RF_V" class="Default">
+      <node ref="C6" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="VDD_4" pintype="passive"/>
+    </net>
+    <net code="22" name="M_U4_G" class="Default">
+      <node ref="C16" pin="1" pinfunction="L_1" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="GND_3" pintype="passive"/>
+    </net>
+    <net code="23" name="M_U4_V" class="Default">
+      <node ref="C16" pin="2" pinfunction="R_2" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="VCC_4" pintype="passive"/>
+    </net>
+    <net code="24" name="M_X1" class="Default">
+      <node ref="C12" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="XC1_5" pintype="passive"/>
+      <node ref="Y1" pin="1" pinfunction="Right_1" pintype="passive"/>
+    </net>
+    <net code="25" name="M_X2" class="Default">
+      <node ref="R6" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="XC2_6" pintype="passive"/>
+    </net>
+    <net code="26" name="M_YL" class="Default">
+      <node ref="C13" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="R6" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="Y1" pin="2" pinfunction="Left_2" pintype="passive"/>
+    </net>
+    <net code="27" name="unconnected-(C3-Pad_A-Pad1)" class="Default">
+      <node ref="C3" pin="1" pinfunction="Pad_A_1" pintype="passive"/>
+    </net>
+    <net code="28" name="unconnected-(C3-Pad_B-Pad2)" class="Default">
+      <node ref="C3" pin="2" pinfunction="Pad_B_2" pintype="passive"/>
+    </net>
+    <net code="29" name="unconnected-(D1-Rear_B-Pad2)" class="Default">
+      <node ref="D1" pin="2" pinfunction="Rear_B_2" pintype="passive"/>
+    </net>
+    <net code="30" name="unconnected-(J1-H/L-Pad1)" class="Default">
+      <node ref="J1" pin="1" pinfunction="H/L_1" pintype="passive"/>
+    </net>
+    <net code="31" name="unconnected-(J1-ROCK-Pad5)" class="Default">
+      <node ref="J1" pin="5" pinfunction="ROCK_5" pintype="passive"/>
+    </net>
+    <net code="32" name="unconnected-(J1-S/B-Pad3)" class="Default">
+      <node ref="J1" pin="3" pinfunction="S/B_3" pintype="passive"/>
+    </net>
+    <net code="33" name="unconnected-(J1-S/F-Pad2)" class="Default">
+      <node ref="J1" pin="2" pinfunction="S/F_2" pintype="passive"/>
+    </net>
+    <net code="34" name="unconnected-(J1-VDD-Pad6)" class="Default">
+      <node ref="J1" pin="6" pinfunction="VDD_6" pintype="passive"/>
+    </net>
+    <net code="35" name="unconnected-(JK1-NC-Pad5)" class="Default">
+      <node ref="JK1" pin="5" pinfunction="NC_5" pintype="passive"/>
+    </net>
+    <net code="36" name="unconnected-(JK1-NO-Pad4)" class="Default">
+      <node ref="JK1" pin="4" pinfunction="NO_4" pintype="passive"/>
+    </net>
+    <net code="37" name="unconnected-(JK2-NC-Pad5)" class="Default">
+      <node ref="JK2" pin="5" pinfunction="NC_5" pintype="passive"/>
+    </net>
+    <net code="38" name="unconnected-(JK2-NO-Pad4)" class="Default">
+      <node ref="JK2" pin="4" pinfunction="NO_4" pintype="passive"/>
+    </net>
+    <net code="39" name="unconnected-(Q1-A-Pad1)" class="Default">
+      <node ref="Q1" pin="1" pinfunction="A_1" pintype="passive"/>
+    </net>
+    <net code="40" name="unconnected-(Q1-B-Pad2)" class="Default">
+      <node ref="Q1" pin="2" pinfunction="B_2" pintype="passive"/>
+    </net>
+    <net code="41" name="unconnected-(Q1-C-Pad3)" class="Default">
+      <node ref="Q1" pin="3" pinfunction="C_3" pintype="passive"/>
+    </net>
+    <net code="42" name="unconnected-(Q2-Pair_L-Pad1)" class="Default">
+      <node ref="Q2" pin="1" pinfunction="Pair_L_1" pintype="passive"/>
+    </net>
+    <net code="43" name="unconnected-(Q2-Pair_R-Pad2)" class="Default">
+      <node ref="Q2" pin="2" pinfunction="Pair_R_2" pintype="passive"/>
+    </net>
+    <net code="44" name="unconnected-(Q3-Pair_L-Pad1)" class="Default">
+      <node ref="Q3" pin="1" pinfunction="Pair_L_1" pintype="passive"/>
+    </net>
+    <net code="45" name="unconnected-(Q3-Pair_R-Pad2)" class="Default">
+      <node ref="Q3" pin="2" pinfunction="Pair_R_2" pintype="passive"/>
+    </net>
+    <net code="46" name="unconnected-(Q4-Rear_A-Pad1)" class="Default">
+      <node ref="Q4" pin="1" pinfunction="Rear_A_1" pintype="passive"/>
+    </net>
+    <net code="47" name="unconnected-(Q4-Rear_B-Pad2)" class="Default">
+      <node ref="Q4" pin="2" pinfunction="Rear_B_2" pintype="passive"/>
+    </net>
+    <net code="48" name="unconnected-(R8-Right-Pad2)" class="Default">
+      <node ref="R8" pin="2" pinfunction="Right_2" pintype="passive"/>
+    </net>
+    <net code="49" name="unconnected-(R10-Right-Pad2)" class="Default">
+      <node ref="R10" pin="2" pinfunction="Right_2" pintype="passive"/>
+    </net>
+    <net code="50" name="unconnected-(U1-Pad1)" class="Default">
+      <node ref="U1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="51" name="unconnected-(U1-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="52" name="unconnected-(U1-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="53" name="unconnected-(U1-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="4_4" pintype="passive"/>
+    </net>
+    <net code="54" name="unconnected-(U1-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="5_5" pintype="passive"/>
+    </net>
+    <net code="55" name="unconnected-(U1-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="6_6" pintype="passive"/>
+    </net>
+    <net code="56" name="unconnected-(U1-Pad9)" class="Default">
+      <node ref="U1" pin="9" pinfunction="9_9" pintype="passive"/>
+    </net>
+    <net code="57" name="unconnected-(U1-Pad10)" class="Default">
+      <node ref="U1" pin="10" pinfunction="10_10" pintype="passive"/>
+    </net>
+    <net code="58" name="unconnected-(U1-Pad12)" class="Default">
+      <node ref="U1" pin="12" pinfunction="12_12" pintype="passive"/>
+    </net>
+    <net code="59" name="unconnected-(U1-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="14_14" pintype="passive"/>
+    </net>
+    <net code="60" name="unconnected-(U2-CSN-Pad1)" class="Default">
+      <node ref="U2" pin="1" pinfunction="CSN_1" pintype="passive"/>
+    </net>
+    <net code="61" name="unconnected-(U2-DATA-Pad3)" class="Default">
+      <node ref="U2" pin="3" pinfunction="DATA_3" pintype="passive"/>
+    </net>
+    <net code="62" name="unconnected-(U2-SCK-Pad2)" class="Default">
+      <node ref="U2" pin="2" pinfunction="SCK_2" pintype="passive"/>
+    </net>
+    <net code="63" name="unconnected-(U3-Center-Pad2)" class="Default">
+      <node ref="U3" pin="2" pinfunction="Center_2" pintype="passive"/>
+    </net>
+    <net code="64" name="unconnected-(U3-Left-Pad1)" class="Default">
+      <node ref="U3" pin="1" pinfunction="Left_1" pintype="passive"/>
+    </net>
+    <net code="65" name="unconnected-(U3-Right-Pad3)" class="Default">
+      <node ref="U3" pin="3" pinfunction="Right_3" pintype="passive"/>
+    </net>
+    <net code="66" name="unconnected-(U3-Tab-Pad4)" class="Default">
+      <node ref="U3" pin="4" pinfunction="Tab_4" pintype="passive"/>
+    </net>
+  </nets>
+</export>

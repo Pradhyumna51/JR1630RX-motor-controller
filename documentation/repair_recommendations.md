@@ -1,0 +1,7 @@
+# Repair decisions
+- Preserve before/after photographs and readings. Remove only loose debris with a dry ESD-safe brush on an isolated board. No immersion, abrasive marking recovery or solvent flooding of flux-proof relays.
+- If a blade is loose or a joint demonstrably open, inspect mating terminal tension, heat damage, barrel plating and copper both faces. Replace damaged connector hardware with the verified current and temperature grade. A cracked plated hole needs professional repair and current-path verification.
+- For an open F1, identify its exact type, hold/trip behavior and cause before like-for-like replacement. No wire link. No additions to Q5/Q6/D6/C19 without a matching assembly record.
+- If a winding is proven open after accounting for the parallel diode, verify driver and clamp first. Match coil, Form C footprint, material, load duty and enclosure. Never file contacts. Confirm a purported TA6586 short separately from C17 and wiring before replacement.
+- Q4/D1 replacements require actual markings, topology, surge and heat data, gate drive and tab insulation. Preserve pads, bushings and sink isolation. U3 requires confirmed pin order and output. Do not replace U1 with blank silicon.
+- After repair repeat all cold checks. Functional release requires qualified verification of rated power, load, thermal behavior, both directions, neutral, brake, command loss and reset in a guarded fixture with independent cutoff. No rider during validation. This report does not clear the board for service.

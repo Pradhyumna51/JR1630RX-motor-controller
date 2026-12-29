@@ -1,0 +1,47 @@
+Terminal,Original 40,After registration,After macros,Current proposed group,Other proposed nodes,Verified on board
+C3.1,Open,Open,Inferred,M_LOGIC,U3.3 U1.1,No
+C3.2,Open,Open,Inferred,M_FILTER,C7.1 C8.1 C9.1,No
+C7.1,Added later,Open,Inferred,M_FILTER,C3.2 C8.1 C9.1,No
+C8.1,Added later,Open,Inferred,M_FILTER,C3.2 C7.1 C9.1,No
+C9.1,Added later,Open,Inferred,M_FILTER,C3.2 C7.1 C8.1,No
+D1.2,Open,Inferred,Inferred,H_RAW,P1.1 F1.2 JK2.5,No
+J1.1,Open,Open,Open,,,No
+J1.2,Open,Open,Open,,,No
+J1.3,Open,Open,Open,,,No
+J1.5,Open,Open,Open,,,No
+J1.6,Open,Open,Open,,,No
+JK1.4,Open,Inferred,Inferred,M_T1,R8.2,No
+JK1.5,Open,Open,Open,,,No
+JK2.4,Open,Open,Open,,,No
+JK2.5,Open,Inferred,Inferred,H_RAW,P1.1 F1.2 D1.2,No
+Q1.1,Open,Inferred,Inferred,M_Q1_IN,R10.2,No
+Q1.2,Open,Open,Open,,,No
+Q1.3,Open,Inferred,Inferred,M_Q4_CTL,Q4.3 TP1.1,No
+Q2.1,Open,Inferred,Inferred,M_BASE2,R12.1,No
+Q2.2,Open,Open,Open,,,No
+Q3.1,Open,Inferred,Inferred,M_BASE3,R11.1,No
+Q3.2,Open,Open,Open,,,No
+Q4.1,Open,Inferred,Inferred,M_RET,P1.2 J1.4,No
+Q4.2,Open,Open,Open,,,No
+R10.2,Open,Inferred,Inferred,M_Q1_IN,Q1.1,No
+R2.2,Added later,Open,Open,,,No
+R3.2,Added later,Open,Open,,,No
+R4.2,Added later,Open,Open,,,No
+R8.2,Open,Inferred,Inferred,M_T1,JK1.4,No
+U1.1,Open,Open,Inferred,M_LOGIC,U3.3 C3.1,No
+U1.2,Open,Inferred,Inferred,M_IN4,R4.1 C9.2,No
+U1.3,Open,Inferred,Inferred,M_IN3,R3.1 C8.2,No
+U1.4,Open,Open,Open,,,No
+U1.5,Open,Open,Open,,,No
+U1.6,Open,Open,Open,,,No
+U1.9,Open,Inferred,Inferred,M_DR12,R12.2,No
+U1.10,Open,Inferred,Inferred,M_DR11,R11.2,No
+U1.12,Open,Open,Open,,,No
+U1.14,Open,Open,Open,,,No
+U2.1,Open,Open,Open,,,No
+U2.2,Open,Open,Open,,,No
+U2.3,Open,Open,Open,,,No
+U3.1,Open,Open,Open,,,No
+U3.2,Open,Open,Open,,,No
+U3.3,Open,Open,Inferred,M_LOGIC,C3.1 U1.1,No
+U3.4,Open,Open,Open,,,No

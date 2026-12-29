@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JR1630RX · U1 resistance record</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1200px;background:#f4f5f2;color:#192f32;font:16px/1.45 system-ui;padding:16px}h1{font-size:25px;margin:0}a{color:#135763}p{margin:8px 0}section{background:white;border:1px solid #c9d6d4;border-radius:12px;padding:14px}main{display:grid;grid-template-columns:2fr 1fr;gap:14px}canvas{width:100%;border-radius:8px;background:#102929}select,input,button{padding:10px;font:inherit;border:1px solid #aac2be;border-radius:6px;max-width:100%;min-width:0}input,select{display:block;width:100%}button{background:#155a54;color:white;cursor:pointer}button:disabled{opacity:.45}label{display:block;font-size:14px;margin:7px 0}b{display:inline-block;border-radius:5px;padding:3px 8px;color:#091f27;background:#6eeafa}b+b{background:#ffe072}small{color:#485b5e}nav{display:flex;justify-content:space-between;align-items:center;margin:10px 0}#tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}@media(max-width:800px){main{display:block}section{margin:8px 0;padding:10px}}
+</style>
+<h1>JR1630RX &nbsp; / &nbsp; U1 resistance record</h1>
+<p>Disconnected and discharged board only. Read the <a href="safe_testing_procedure.md">bench card</a> first. Stop for damaged copper, conductive debris, residual voltage, unexpected rail shorts or uncertain access. Skip a pair if meter limits or pad identity are uncertain.</p>
+<main><section><select aria-label="Select pair" id="pick"></select><nav><button id="prev">Back</button><span id="count"></span><button id="next">Next</button></nav><canvas id="pic" width="1200" height="710"></canvas>
+<p id="pair"></p><small>IMG_3627 rotated 180°. Circles locate areas only. Use accessible solder lands. C3 upper is hidden and excluded. A pair is a question, never an instruction to join the pads.</small>
+<p><a href="macro_review.md">Trace notes</a> · <a href="logic_inspector.html">Compare both sides</a> · <a href="programming_decision.md">Programming assessment</a></p>
+</section><section><strong>Meter setup for this session</strong><div id="tools"></div><small>Survey limits ≤0.2 V open circuit and ≤100 µA short circuit. Use manufacturer data. This page records readings only.</small><hr>
+<div id="values"></div><p id="done"></p><button id="save">Export all rows to CSV</button><p><small>Entries stay in this tab until it closes or reloads. Export before leaving. Blank means unknown. Record OL explicitly for overrange.</small></p></section></main>
+<script>
+const [pts,rows,head]=[{"U3 right": [582, 161], "U3 left": [479, 159], "U3 center": [531, 155], "U3 tab": [525, 30], "R2 left": [1013, 530], "R8 left": [678, 554], "R10 left": [487, 595], "R5 left": [187, 460], "R5 right": [253, 460], "C9 left": [864, 413], "C8 left": [864, 469], "C7 left": [862, 529], "C3 lower": [748, 366], "U1.1": [638, 292], "U1.2": [595, 292], "U1.3": [553, 292], "U1.4": [509, 292], "U1.5": [467, 292], "U1.6": [424, 292], "U1.7": [381, 292], "U1.8": [371, 507], "U1.9": [412, 507], "U1.10": [455, 507], "U1.11": [500, 507], "U1.12": [545, 507], "U1.13": [586, 507], "U1.14": [630, 507], "U2.1": [127, 401], "U2.2": [170, 401], "U2.3": [215, 401], "U2.4": [258, 401], "U2.5": [266, 203], "U2.6": [224, 203], "U2.7": [181, 203], "U2.8": [134, 203]}, [["Rail separation", "U2.4", "U2.7"], ["Reference", "U3 left", "U2.7"], ["Reference", "U3 right", "U2.4"], ["Reference", "U3 right", "U3 left"], ["Supply candidate", "U1.1", "U3 right"], ["Supply candidate", "U1.1", "U2.4"], ["Supply candidate", "U1.1", "U2.7"], ["Return candidate", "U1.14", "U2.7"], ["Return candidate", "U1.14", "U3 left"], ["Return candidate", "U1.14", "U2.4"], ["Alternative rails", "U1.4", "U2.4"], ["Alternative rails", "U1.4", "U2.7"], ["Alternative rails", "U1.11", "U2.4"], ["Alternative rails", "U1.11", "U2.7"], ["Control", "U1.11", "R10 left"], ["Hidden via", "U1.12", "R2 left"], ["Sense", "U1.13", "R8 left"], ["Radio host", "U1.4", "U2.1"], ["Radio host", "U1.4", "U2.2"], ["Radio host", "U1.4", "U2.3"], ["Radio host", "U1.5", "U2.1"], ["Radio host", "U1.5", "U2.2"], ["Radio host", "U1.5", "U2.3"], ["Radio host", "U1.6", "U2.1"], ["Radio host", "U1.6", "U2.2"], ["Radio host", "U1.6", "U2.3"], ["Bias", "R5 left", "U2.4"], ["Bias", "R5 left", "U2.7"], ["Bias", "R5 left", "U2.1"], ["Bias", "R5 left", "U2.2"], ["Bias", "R5 left", "U2.3"], ["Bias", "R5 right", "U2.4"], ["Bias", "R5 right", "U2.7"], ["Bias", "R5 right", "U2.1"], ["Bias", "R5 right", "U2.2"], ["Bias", "R5 right", "U2.3"], ["Filter common", "C3 lower", "C9 left"], ["Filter common", "C3 lower", "C8 left"], ["Filter common", "C3 lower", "C7 left"], ["Filter common", "C3 lower", "U2.7"], ["Regulator", "U3 center", "U3 tab"]], ["Purpose", "A", "B", "Red A ohms", "Red B ohms", "Shorted leads ohms", "Meter and range", "Open circuit V", "Test uA", "Notes"]], $=id=>document.getElementById(id), p=$('pick'), im=new Image(), c=$('pic').getContext('2d'), rec=rows.map(()=>Array(10).fill(''))
+rows.forEach(([g,a,b],i)=>p.add(new Option((i+1)+' · '+g+' / '+a+' ↔ '+b,i)))
+for(let k of [6,5,7,8,3,4,9]){
+ let l=document.createElement('label');l.textContent=k==3?'Red on A, black on B (Ω)':k==4?'Red on B, black on A (Ω)':head[k]
+ let e=document.createElement('input');e.id='f'+k;l.append(e);$([3,4,9].includes(k)?'values':'tools').append(l)
+ e.oninput=()=>{rec[+p.value][k]=e.value;progress()}
+}
+function progress(){$('done').textContent=rec.filter(r=>r[3].trim()&&r[4].trim()).length+' of '+rows.length+' pairs recorded both ways'}
+function show(){
+ let i=+p.value,[g,a,b]=rows[i];$('count').textContent=(i+1)+' / '+rows.length;$('prev').disabled=!i;$('next').disabled=i===rows.length-1
+ $('pair').innerHTML='<b>A &nbsp; '+a+'</b> <b>B &nbsp; '+b+'</b>'
+ for(let k of [3,4,9])$('f'+k).value=rec[i][k]
+ if(!im.naturalWidth)return
+ c.save();c.translate(1200,710);c.rotate(Math.PI);c.drawImage(im,1980,380,1200,710,0,0,1200,710);c.restore()
+ for(let [n,t,col,dy] of [[a,'A','#6eeafa',-49],[b,'B','#ffe072',49]]){
+ let [x,y]=pts[n];c.beginPath();c.arc(x,y,18,0,Math.PI*2);c.strokeStyle='#092930';c.lineWidth=9;c.stroke();c.strokeStyle=col;c.lineWidth=5;c.stroke()
+ if(y+dy<18)dy=49;c.fillStyle=col;c.fillRect(x-17,y+dy-16,34,32);c.fillStyle='#092930';c.font='bold 23px system-ui';c.textAlign='center';c.fillText(t,x,y+dy+8)
+ }}
+p.onchange=show;$('prev').onclick=()=>{p.selectedIndex--;show()};$('next').onclick=()=>{p.selectedIndex++;show()}
+$('save').onclick=()=>{
+ let out=[head,...rows.map((r,i)=>[...r,...[3,4,5,6,7,8,9].map(k=>[3,4,9].includes(k)?rec[i][k]:$('f'+k).value)])]
+ let csv=out.map(r=>r.map(s=>'"'+(/^[\s]*[=+@-]/.test(s)?"'":'')+s.replaceAll('"','""')+'"').join(',')).join('\r\n')
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='JR1630RX_readings.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+im.onload=show;im.src='../research/extracted/27.jpeg';show();progress()
+</script></html>

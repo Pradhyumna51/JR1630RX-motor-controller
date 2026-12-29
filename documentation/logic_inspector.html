@@ -1,0 +1,68 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>JR1630RX | Logic traces</title>
+<style>
+*{box-sizing:border-box}body{background:#101b24;color:#e6f5ef;font:16px/1.5 system-ui;margin:2.7vw}main{display:grid;grid-template-columns:1fr 315px;gap:22px}h1{letter-spacing:-.04em;font-size:clamp(24px,3vw,42px);margin:.2em 0}small{color:#72dfca;letter-spacing:.12em}button,select,input{accent-color:#74d6c4}button,select{color:white;background:#243845;border:1px solid #557482;padding:9px;border-radius:5px;margin:4px}button:hover,button.on{background:#aff2d9;color:#102329}select{width:96%}#pic{position:relative;overflow:hidden;aspect-ratio:1450/750}#space{width:1450px;height:750px;transform-origin:0 0;position:absolute}img,svg{position:absolute;max-width:none;pointer-events:none}img{transform-origin:0 0}#front{transform:translate(3280px,1100px) rotate(180deg)}#back{width:2016px;height:1512px}#pic svg{width:1450px;height:750px;left:0;top:0}#point{color:#ffe9a2}article{min-width:0}aside{background:#172a36;padding:16px}p{max-width:84ch}a{color:#88e7d7}b{color:#ffdb84}label{display:block;margin:9px 0}#mix{width:48%;vertical-align:middle}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;border-bottom:1px solid #304a59;padding:4px}#matrix{overflow:auto}footer{max-width:1040px}#note{color:#ffdf9b} @media(max-width:960px){main{display:block}aside{margin-top:10px}}
+</style>
+<small>JR1630RX &nbsp; / &nbsp; 27 + 42 &nbsp; / &nbsp; PHOTO REGISTRATION</small>
+<h1>Which traces reach U1?</h1>
+<p>Slide between the component face and the mirrored rear. The amber line follows visible rear copper. Dashed segments predict a front connection. All assignments need a meter check.</p>
+<main><article><div id=pic><div id=space><img id=front src="../research/extracted/27.jpeg" width=4032 height=3024><img id=back src="../research/extracted/42.jpeg"><svg id=paths viewBox="100 1610 1450 750"></svg></div></div>
+<label>Front <input type=range min=0 max=100 value=30 id=mix> Rear &nbsp; <output id=ratio></output></label>
+<div id=buttons></div>
+<button id=toggle>Toggle annotations</button><button id=flip>Flip face</button> <span id=point></span>
+<p id=explain></p>
+<div id=matrix><table><thead><tr><th>Pin</th><th>Physical destination to test</th><th>Basis</th></tr></thead><tbody id=rows></tbody></table></div></article>
+<aside><small>UNPOWERED CHECKS</small><h2>Supply fingerprint</h2>
+<p><a href="U1_bench.html">Photo worksheet</a> &middot; Use the <a href="safe_testing_procedure.md">bench limits</a> first. Only record a rail after identifying it independently. Leave uncertain nodes blank.</p>
+<label>U1 supply pin<select id=pos></select></label><label>U1 return pin<select id=neg></select></label>
+<label>U1 pin to U2.1 / CSN<select id=cs></select></label>
+<label>U1 pin to U2.2 / SCK<select id=ck></select></label>
+<label>U1 pin to U2.3 / DATA<select id=io></select></label>
+<p id=note></p><button id=save>Export observations</button><button id=reset>Clear</button><p>Entries stay in this tab until export. No programmer connection or board power.</p></aside></main>
+<footer><p>Front coordinates are relative to the upright crop. Copper sits at board level. Raised packages can appear offset. The toggle aligns only the lower logic area. <a href="programming_decision.md">Programming decision</a> · <a href="probe_map.html">Full rear atlas</a></p></footer>
+<script>
+const $=s=>document.getElementById(s)
+const H=[[-.0490815362,-1.47991053,2146.23099],[-1.48750185,-.116393409,2347.49191],[-.0000646951832,-.0000768504586,1]]
+const T=(x,y)=>H.map(r=>r[0]*x+r[1]*y+r[2])
+const P=([x,y])=>{let [a,b,c]=T(x,y);return [a/c,b/c]}
+let m=H.map(([a,b,c])=>[a,b,c-240*a-22.5*b])
+for(let j=0;j<3;j++){m[0][j]-=100*m[2][j];m[1][j]-=1610*m[2][j]}
+$('back').style.transform='matrix3d('+[m[0][0],m[1][0],0,m[2][0],m[0][1],m[1][1],0,m[2][1],0,0,1,0,m[0][2],m[1][2],0,m[2][2]].join(',')+')'
+let scale
+function resize(){scale=$('pic').clientWidth/1450;$('space').style.transform='scale('+scale+')'}
+addEventListener('resize',resize);resize()
+function mix(){ $('back').style.opacity=$('mix').value/100;$('ratio').textContent=$('mix').value+'% rear'}
+$('mix').oninput=mix;mix()
+$('flip').onclick=()=>{$('mix').value=$('mix').value>50?0:100;mix()}
+$('toggle').onclick=()=>{$('paths').style.visibility=$('paths').style.visibility=='hidden'?'visible':'hidden'}
+$('pic').onpointermove=e=>{let r=$('pic').getBoundingClientRect();$('point').textContent='x '+Math.round(100+(e.clientX-r.x)/scale)+'   y '+Math.round(1610+(e.clientY-r.y)/scale)}
+const u=[[839,1922],[793,1922],[752,1922],[709,1922],[665,1922],[624,1922],[580,1922],[571,2116],[612,2116],[654,2116],[699,2116],[743,2116],[786,2116],[832,2116]]
+const U=['Trace to U3 right and both C3 pads','R4 left / C9 right','R3 left / C8 right','Check radio lines and rail','Check radio lines','Check radio lines','R15 via end','R14 via end','R12 right','R11 right','R10 left','Check R2 left and C7 right','R8 left','Check both return and supply']
+const routes=[
+['Pin key',0,[],'The dot is upper right. The three RF bus pins on U2 are marked C, K and D from left to right. No ordering at U1 has been verified.'],
+['U1.2',2,[[368,953],[310,953],[275,919],[264,705]],'This track meets the via in the C9 and R4 row. Check both pads against U1.2.',[1220,2032]],
+['U1.3',3,[[368,979],[300,979],[244,922],[234,706]],'This track meets the next via down the front filter bank. The rear corner has a pale patch. Check both C8 and R3.',[1220,2090]],
+['U1.9',9,[[174,1070],[150,1070],[141,1060],[141,995],[158,979],[151,630],[169,604],[290,603]],'The destination falls just to the right of R12. Test R12 right, then R11 right as the crossed alternative.',[1280,1974]],
+['U1.10',10,[[173,1044],[190,1027],[177,692],[196,671],[271,671],[292,690],[292,705]],'The end via is beside R11 right. Compare with the neighboring R12 route.',[1132,1974]],
+['Hidden via',0,[[244,984],[244,966],[210,934],[198,706]],'The first via projects beneath the body at x 746, y 2058. U1.12 is the nearest lower lead. A concealed trace could run elsewhere. Check R2 left against all U1 pins.',[1220,2152]],
+['R8',0,[[130,858],[120,619],[292,420],[490,415]],'The track continues past the view to the left throw of JK1. Verify the via at R8 right before assigning any sensing function.',null,[941,2178]],
+['Q4 via',0,[[120,557],[161,510],[161,330]],'This track leaves the logic area toward Q4. Check the single right leg of Q1 against rear Q4 C. The endpoint is partly obscured by surface contamination.',null,[1120,2244]]]
+function render(i){let [name,k,r,t,end,start]=routes[i],a=r.map(P),s=''
+function dot(x,y,n){return '<circle cx="'+x+'" cy="'+y+'" r="13" stroke="#fcda70" stroke-width="4" fill="#10202d"/><text text-anchor="middle" x="'+x+'" y="'+(y+6)+'" fill="white" font-size="17" font-weight="bold">'+n+'</text>'}
+function line(arr,d){return '<polyline points="'+arr.join(' ')+'" fill="none" stroke="'+(d?'#a8fffb':'#ffcc52')+'" stroke-width="6" stroke-dasharray="'+(d?'8 6':'none')+'" stroke-linejoin="round"/>'}
+if(!i){u.forEach(([x,y],j)=>s+=dot(x,y,j+1));[327,370,414].forEach((x,j)=>s+=dot(x,2024,'CKD'[j]))}
+else {s+=line(a,false);if(k||start){let b=k?u[k-1]:start;s+=line([b,a[0]],true)+dot(...b,k||'A')}if(end)s+=line([a.at(-1),end],true)+dot(...end,'B');s+=dot(...a[0],'')+dot(...a.at(-1),'')}
+$('paths').innerHTML=s;$('explain').textContent=t;document.querySelectorAll('#buttons button').forEach((b,j)=>b.className=i==j?'on':'')}
+routes.forEach(([t],i)=>{let b=document.createElement('button');b.textContent=t;b.onclick=()=>render(i);$('buttons').append(b)});render(0)
+$('rows').innerHTML=U.map((t,i)=>'<tr><td>'+(i+1)+'</td><td>'+t+'</td><td>'+([2,3,7,8,9,10].includes(i+1)?'via pair':[11,13].includes(i+1)?'front trace':'unresolved')+'</td></tr>').join('')
+const fields=['pos','neg','cs','ck','io']
+function check(){let [a,b,c,d,e]=fields.map(f=>+$(f).value),v=[a,b,c,d,e].filter(Boolean),t='No pin pattern proves identity or reprogrammability.'
+if(new Set(v).size!=v.length)t='Duplicate assignment. Recheck shared paths, reference rails and lead numbering.'
+else if(a&&b){if(a==1&&b==14)t='This supply pair fits several chips including PIC16F1503 and NY8B062BS14. '+([c,d,e].includes(4)?'A driven bus signal on input-only pin 4 would conflict with PIC16F1503. The Nyquest example allows open-drain output.':'Check the function of pin 4.')+' No part ID.'
+else if(a==4&&b==11)t='Compatible with both Padauk examples. OTP and MTP cannot be distinguished by these readings. Recheck the role of R10.'
+else t='Neither illustrated rail pair matches. Check orientation and independent rails.'}
+if([c,d,e].some(v=>[2,3,7,8,9,10,11,13].includes(v)))t+=' A bus entry overlaps a proposed function. Recheck for an intervening resistor or a wrong trace.'
+$('note').textContent=t}
+fields.forEach(f=>{$(f).innerHTML='<option value="0">Unverified</option>'+u.map((_,i)=>'<option value="'+(i+1)+'">U1.'+(i+1)+'</option>').join('');$(f).onchange=check});check()
+$('reset').onclick=()=>{fields.forEach(f=>$(f).value=0);check()}
+$('save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['function,U1_pin\n'+fields.map((f,i)=>['supply','return','CSN','SCK','DATA'][i]+','+(+$(f).value||'unknown')).join('\n')],{type:'text/csv'}));a.download='U1_observations.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+</script></html>

@@ -1,0 +1,2 @@
+# Local tools
+PowerShell, Python 3.14, PyMuPDF for native embedded image extraction, MiKTeX pdftotext (GB1 warning on manual), ffmpeg, agy, KiCad CLI 10.0.3 under C:/Program Files/KiCad/10.0/bin. HEIC decode used pillow-heif. Resolved pip Pillow 13 conflict with installed applications by selecting Pillow 12.3.0 and pillow-heif 1.8.1. No Pillow conflicts reported on recheck. Run python research/decode.py from root only to regenerate derivatives. No hardware interface used.

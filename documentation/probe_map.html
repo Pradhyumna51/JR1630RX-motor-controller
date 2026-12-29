@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JR1630RX · Pad atlas</title>
+<style>body{background:#101d25;color:#ecf3ef;margin:3vw;font:16px/1.5 system-ui}h1{letter-spacing:-.04em;font-size:clamp(26px,4vw,46px);margin:0}small{color:#83dfcb;text-transform:uppercase;letter-spacing:.14em}main{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,30%);gap:2vw}svg{width:100%;background:#192d39}button,select{background:#203944;color:white;border:1px solid #63818a;border-radius:5px;padding:10px;margin:3px;font-size:15px}button.active{background:#aef1de;color:#113335}p{max-width:78ch}b,a{color:#ffda85}aside{padding:10px}#key{font:15px/1.8 monospace;white-space:pre-wrap}circle{fill:#0002;stroke:#ffdc79;stroke-width:5}text{font:bold 24px monospace;fill:white;stroke:#0b2028;stroke-width:6;paint-order:stroke} @media(max-width:800px){main{display:block}}</style>
+<small>JR1630RX &nbsp; / &nbsp; Photo 3642 &nbsp; / &nbsp; Rear copper</small><h1>Unpowered probe atlas</h1>
+<p>Disconnect all sources, harnesses and motors. Read the <a href="safe_testing_procedure.md">measurement limits</a> first. Rings locate pads. Names indicate hypotheses, never voltage permissions.</p>
+<nav></nav><main><svg viewBox="0 0 1550 1435"><image href="../research/extracted/42.jpeg" x="-240" y="-22.5" width="2016" height="1512"/><g id="marks"></g></svg><aside><small>Selected region</small><h2></h2><p id="note"></p><div id="key"></div><p><button id="zoom">Enlarge region</button><button id="hide">Toggle rings</button></p><a href="../research/extracted/27.jpeg">Original front view (rotate 180°)</a></aside></main>
+<script>
+const groups=[
+['P1 and F1','Check the two legs of each blade first. Compare F1 near J1 to +BAT and the other leg to positive P1. An intact fuse can make both sides beep.',[[95,55,'+BAT'],[295,200,'F near'],[385,200,'F far'],[1317,182,'P+'],[1420,182,'P+'],[1450,332,'P−'],[1450,447,'P−']]],
+['J1','Survey numbers start at the H/L end. A mating plug seen from its wire side may be reversed. VDD and ROCK have no known safe input level.',[55,116,177,237,297,357,418].map((y,i)=>[91+i*3,y,(7-i)+' '+['+BAT','VDD','ROCK','VSS','S/B','S/F','H/L'][i]])],
+['U4 and white','Square land is pin 1. Check 5 and 6 to W+ and 7 and 8 to W−. W names follow print only. Polarity reverses in use.',[[977,1250,'1 BI'],[977,1197,'2 FI'],[977,1146,'3 G'],[977,1092,'4 V'],[1131,1087,'5'],[1131,1138,'6'],[1131,1189,'7'],[1131,1240,'8'],[1332,1145,'W+'],[1332,1230,'W−']]],
+['Control vias','Via centers are approximate. Use accessible component pads, never scrape the mask. Check U1.8 to R14 and U1.7 to R15, then the crossed alternatives.',[[175,1097,'8?'],[370,1090,'7?'],[870,1250,'R14?'],[870,1220,'R15?']]],
+['JK1','Measured from the left relay in this view. A and B are predicted coil ends. T1 and T2 are predicted NO and NC. Compare common to vertical blade and both throws at rest.',[[490,415,'T1'],[755,420,'T2'],[500,690,'A'],[760,680,'B'],[630,730,'COM'],[1307,893,'V'],[1404,893,'V']]],
+['JK2','Repeat independently for the right relay. Compare common to horizontal blade. Do not apply coil power.',[[849,464,'T1'],[1103,450,'T2'],[850,727,'A'],[1100,716,'B'],[975,760,'COM'],[1330,650,'H'],[1330,750,'H']]],
+['Heatsink','Local A/B/C order follows this rear view. Test D1 outer pair and check isolation to hardware. Q4 architecture unresolved.',[[485,180,'A'],[540,180,'B'],[598,180,'C'],[840,165,'A'],[897,165,'B'],[955,165,'C'],[118,558,'via?']]]]
+let selected=0,large=false
+const get=s=>document.querySelector(s)
+function show(i){selected=i;const [title,note,pts]=groups[i];get('h2').textContent=title;get('#note').textContent=note;get('#key').textContent='Native pixels   x     y\n'+pts.map(([x,y,t])=>t.padEnd(12)+' '+String(480+x*2).padStart(4)+'  '+String(45+y*2).padStart(4)).join('\n')
+get('#marks').innerHTML=pts.map(([x,y,t])=>'<circle cx="'+x+'" cy="'+y+'" r="'+(i==3?11:23)+'"/><text x="'+(x+(i==1?40:0))+'" y="'+(y+(i==1?8:i==2||i==3?6:-32))+'" text-anchor="'+(i==1?'start':i==2||i==3?'end':'middle')+'" dx="'+(i==2||i==3?-28:0)+'">'+t+'</text>').join('')
+const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),a=Math.min(...xs),b=Math.min(...ys)
+get('svg').setAttribute('viewBox',large?[a-150,b-90,Math.max(...xs)-a+300,Math.max(...ys)-b+180].join(' '):'0 0 1550 1435')
+document.querySelectorAll('nav button').forEach((el,j)=>el.className=i==j?'active':'')}
+groups.forEach(([t],i)=>{let btn=document.createElement('button');btn.textContent=t;btn.onclick=()=>show(i);get('nav').append(btn)})
+get('#zoom').onclick=()=>{large=!large;get('#zoom').textContent=large?'Full board':'Enlarge region';show(selected)}
+get('#hide').onclick=()=>{let e=get('#marks');e.style.display=e.style.display?'':'none'};show(0)
+</script></html>

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+research/extracted/view*.jpeg
+research/extracted/ref*.jpeg
+research/extracted/p2_*.jpeg
+research/extracted/logic*.jpeg
+research/extracted/bench.jpeg
+research/extracted/packet.jpeg
+research/extracted/request*.jpeg
+research/extracted/app*.jpeg
+schematics/.history/

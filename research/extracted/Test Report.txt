@@ -1,0 +1,954 @@
+                                                                                               Project No.: ZKT-210928L5168E
+                                                                                                                  Page 1 of 32
+
+
+
+                                    FCC TEST REPORT
+                                  FCC ID:2AWOB-JR1806TX
+Report Number.....................................: ZKT-210928L5168E
+
+                                                          Sept. 23, 2021 to Oct. 21, 2021
+Date of Test.......................................................:
+
+Date of issue.........................................: Oct. 21, 2021
+
+Total number of pages.......................... 32
+
+Test Result .......................................... : PASS
+
+Testing Laboratory............................... : Shenzhen ZKT Technology Co., Ltd.
+
+                                                            1/F, No. 101, Building B, No. 6, Tangwei Community Industrial
+Address ............................................... :
+                                                            Avenue, Fuhai Street, Bao'an District, Shenzhen, China
+
+Applicant's name ................................: DONGGUAN HOGNYUANWEI Technology Co.,LTD
+
+                                                            155 East Central Road, Xiansha Second Industrial Zone, GaoBu
+Address ............................................... :
+                                                            Town, Dongguan City, Guangdong Province
+
+Manufacturer's name .........................: NANYANG ZHICHUANGYUAN Technology Co.,LTD
+                                                            Building 1 Intersection of Pangu Avenue and Gongye Road, Tongbai
+Address ............................................... :
+                                                            Industrial Cluster, Tongbai County, Nanyang City, Henan Province
+Test specification:
+
+                                                            FCC CFR Title 47 Part 15 Subpart C Section 15.249
+Standard................................................:
+                                                            ANSI C63.10:2013
+
+Test procedure..................................... : /
+
+Non-standard test method ................: N/A
+
+Test Report Form No........................ : TRF-EL-111_V0
+
+Test Report Form(s) Originator..... : ZKT Testing
+
+Master TRF ........................................ : Dated: 2020-01-06
+This device described above has been tested by ZKT, and the test results show that the equipment under
+test (EUT) is in compliance with the FCC requirements. And it is applicable only to the tested sample
+identified in the report.
+This report shall not be reproduced except in full, without the written approval of ZKT, this document may
+be altered or revised by ZKT, personal only, and shall be noted in the revision of the document.
+Product name....................................... : Remote Controller
+
+Trademark ...........................................: N/A
+Model/Type reference......................... : JR1806TX, JR1922RXS,JR1630RX,JR1958RX-2S,JR1922RXS-2
+
+Ratings.................................................. : DC 3V
+                                                                                              Project No.: ZKT-210928L5168E
+                                                                                                                 Page 2 of 32
+Testing procedure and testing location:
+
+
+ Testing Laboratory................................... :            Shenzhen ZKT Technology Co., Ltd.
+
+ Address ...................................................... :   1/F, No. 101, Building B, No. 6, Tangwei Community
+                                                                    Industrial Avenue, Fuhai Street, Bao'an District,
+                                                                    Shenzhen, China
+
+
+
+
+ Tested by (name + signature) .................... :                Alen He
+
+
+
+
+ Reviewer (name + signature)..................... :                 Joe Liu
+
+
+
+
+ Approved (name + signature) .................... :                 Lake Xie
+                                                   Project No.: ZKT-210928L5168E
+                                                                      Page 3 of 32
+
+
+
+
+                        Table of Contents                                      Page
+
+
+1.VERSION                                                                  5
+2.SUMMARY OF TEST RESULTS                                                  6
+  2.1 TEST FACILITY                                                        7
+  2.2 MEASUREMENT UNCERTAINTY                                              7
+3. GENERAL INFORMATION                                                     8
+  3.1 GENERAL DESCRIPTION OF EUT                                           8
+  3.2 DESCRIPTION OF TEST MODES                                            9
+  3.3 BLOCK DIGRAM SHOWING THE CONFIGURATION OF SYSTEM TESTED              9
+  3.4 DESCRIPTION OF SUPPORT UNITS(CONDUCTED MODE)                         9
+  3.5 EQUIPMENTS LIST FOR ALL TEST ITEMS                                  11
+4. EMC EMISSION TEST                                                      12
+  4.1 CONDUCTED EMISSION MEASUREMENT                                      12
+     4.1.1 1POWER LINE CONDUCTED EMISSION LIMITS                          12
+     4.1.2 TEST PROCEDURE                                                 12
+     4.1.3 DEVIATION FROM TEST STANDARD                                   12
+     4.1.4 TEST SETUP                                                     13
+     4.1.5 EUT OPERATING CONDITIONS                                       13
+     4.1.6 TEST RESULTS                                                   14
+  4.2 RADIATED EMISSION MEASUREMENT                                       16
+     4.2.1 RADIATED EMISSION LIMITS                                       16
+     4.2.2 TEST PROCEDURE                                                 17
+     4.2.3 DEVIATION FROM TEST STANDARD                                   17
+     4.2.4 TEST SETUP                                                     17
+     4.2.5 EUT OPERATING CONDITIONS                                       18
+5. BANDWIDTH OF FREQUENCY BAND EDGE                                       24
+    5.1 TEST REQUIREMENT:                                                 24
+    5.2 TEST PROCEDURE                                                    24
+    5.3 DEVIATION FROM TEST STANDARD                                      24
+    5.4 TEST SETUP                                                        24
+    5.5 EUT OPERATING CONDITIONS                                          25
+    5.6 TEST RESULT                                                       26
+6. CHANNEL BANDWIDTH                                                      28
+    6.1 APPLIED PROCEDURES / LIMIT                                        28
+    6.2 TEST PROCEDURE                                                    28
+    6.3 DEVIATION FROM STANDARD                                           28
+    6.4 TEST SETUP                                                        28
+                                          Project No.: ZKT-210928L5168E
+                                                             Page 4 of 32
+
+
+                      Table of Contents                               Page
+
+
+    6.5 EUT OPERATION CONDITIONS                                 28
+    6.6 TEST RESULTS                                             29
+7.ANTENNA REQUIREMENT                                            31
+8. TEST SETUP PHOTO                                              32
+9. EUT CONSTRUCTIONAL DETAILS                                    32
+                                                Project No.: ZKT-210928L5168E
+                                                                   Page 5 of 32
+1.VERSION
+
+       Report No.      Version        Description                  Approved
+
+    ZKT-210928L5168E   Rev.01    Initial issue of report          Oct. 21, 2021
+                                                                        Project No.: ZKT-210928L5168E
+                                                                                           Page 6 of 32
+2.SUMMARY OF TEST RESULTS
+
+
+ Test procedures according to the technical standards:
+
+
+                                      FCC Part15 (15.249) , Subpart C
+
+           Standard
+                                               Test Item                 Judgment         Remark
+            Section
+       FCC part 15.203                   Antenna requirement               PASS
+
+       FCC part 15.207           AC Power Line Conducted Emission           N/A
+
+                             Fundamental &Radiated Spurious Emission
+       FCC part 15.249                                                     PASS
+                                          Measurement
+
+    FCC part 15.249 (a)(2)             20dB Channel Bandwidth              PASS
+
+       FCC part 15.205                        Band Edge                    PASS
+
+
+ NOTE:
+     (1)” N/A” denotes test is not applicable in this Test Report
+                                                                            Project No.: ZKT-210928L5168E
+                                                                                               Page 7 of 32
+
+2.1 TEST FACILITY
+    Shenzhen ZKT Technology Co., Ltd.
+    Add. : 1/F, No. 101, Building B, No. 6, Tangwei Community Industrial Avenue, Fuhai Street, Bao'an
+    District, Shenzhen, China
+
+    FCC Test Firm Registration Number: 692225
+    Designation Number: CN1299
+    IC Registered No.: 27033
+
+2.2 MEASUREMENT UNCERTAINTY
+   The reported uncertainty of measurement y ± U, where expended uncertainty U is based on a standard
+   uncertainty multiplied by a coverage factor of k=2, providing a level of confidence of approximately 95 %.
+
+
+              No.        Item                                      Uncertainty
+              1          Conducted Emission Test                   ±1.38dB
+              2          RF power conducted                        ±0.16dB
+              3          Spurious emissions conducted              ±0.21dB
+              4          All emissions radiated(<1G)               ±4.68dB
+              5          All emissions radiated(>1G)               ±4.89dB
+              6          Temperature                               ±0.5°C
+              7          Humidity                                  ±2%
+                                                                     Project No.: ZKT-210928L5168E
+                                                                                        Page 8 of 32
+3. GENERAL INFORMATION
+
+3.1 GENERAL DESCRIPTION OF EUT
+
+
+       Product Name:          Remote Controller
+       Model No.:             JR1806TX, JR1922RXS,JR1630RX,JR1958RX-2S
+       Model Different.:      All above models are identical in the same PCB layout, interior
+                              structure and electrical circuits. The only difference is model name
+                              for commercial purpose.
+       Serial No.:            N/A
+
+       Hardware Version:      H1.0
+       Software Version:      S1.0
+       Sample(s) Status:      Engineer sample
+       Operation Frequency:   2407MHz~ 2473MHz
+       Channel Numbers:       3
+       Modulation Type:       GFSK
+       Antenna Type:          PCB Antenna
+       Antenna gain:          0dBi
+       Power supply:          DC 3V
+       SWITCHING POWER
+                              N/A
+       ADAPTER:
+                                                                            Project No.: ZKT-210928L5168E
+                                                                                               Page 9 of 32
+
+           Operation Frequency each of channel
+            Channel        Frequency      Channel         Frequency      Channel           Frequency
+                1          2407 MHz           2            2440 MHz          3             2473 MHz
+
+
+
+          Note:
+          In section 15.31(m), regards to the operating frequency range over 10 MHz, the Lowest frequency,
+          the middle frequency, and the highest frequency of channel were selected to perform the test, and
+          the selected channel see below:
+
+                    Channel                       Frequency
+              The lowest channel                  2407MHz
+              The middle channel                  2440MHz
+             The Highest channel                  2473MHz
+
+
+
+3.2 DESCRIPTION OF TEST MODES
+
+     Transmitting mode             Keep the EUT in continuously transmitting mode
+       Remark: During the test, the test voltage was tuned from 85% to 115% of the nominal rated supply
+       voltage, and found that the worst case was under the nominal rated supply condition. So the report just
+       shows that condition’s data.
+
+
+ Test Software                 BT Test Tool
+ Power level setup             <0dBm
+
+3.3 BLOCK DIGRAM SHOWING THE CONFIGURATION OF SYSTEM TESTED
+
+ Conducted Emission
+
+AC Line        EUT
+
+
+ Radiated Emission
+
+
+ EUT
+
+Conducted Spurious
+
+ EUT
+
+
+3.4 DESCRIPTION OF SUPPORT UNITS(CONDUCTED MODE)
+
+  The EUT has been tested as an independent unit together with other necessary accessories or support
+  units. The following support units or accessories were used to form a representative test configuration
+  during the tests.
+
+   Item      Equipment        Mfr/Brand            Model/Type No.         Series No.              Note
+              Remote
+   E-1                           N/A                JR1806TX                 N/A                  EUT
+              Controller
+                                                                     Project No.: ZKT-210928L5168E
+                                                                                       Page 10 of 32
+
+
+
+
+Item    Shielded Type   Ferrite Core        Length                           Note
+
+
+
+
+Note:
+ (1)     The support equipment was authorized by Declaration of Confirmation.
+ (2)     For detachable type I/O cable should be specified the length in cm in『Length』column.
+                                                                          Project No.: ZKT-210928L5168E
+                                                                                            Page 11 of 32
+3.5 EQUIPMENTS LIST FOR ALL TEST ITEMS
+
+     Radiation Test equipment
+
+Item          Equipment    Manufacturer    Type No.        Serial No.      Last calibration Calibrated until
+        Spectrum Analyzer
+ 1                          KEYSIGHT        9020A        MY45109572        Sep. 21, 2021    Sep. 20, 2022
+          (9kHz-26.5GHz)
+        Spectrum Analyzer
+ 2                            Agilent      E4446A           100363         Sep. 21, 2021    Sep. 20, 2022
+           (1GHz-40GHz)
+            Test Receiver
+ 3                             R&S          ESCI7           101169         Sep. 21, 2021    Sep. 20, 2022
+             (9kHz-7GHz)
+            Bilog Antenna
+ 4                         Schwarzbeck    VULB9168           00877         Sep. 21, 2021    Sep. 20, 2022
+        (30MHz-1400MHz)
+            Horn Antenna  SCHWARZBEC
+ 5                                       BBHA9120D           1541          Sep. 21, 2021    Sep. 20, 2022
+           (1GHz-18GHz)         K
+            Horn Antenna
+ 6                         A.H. System     SAS-574            588          Sep. 21, 2021    Sep. 20, 2022
+          (18GHz-40GHz)
+               Amplifier                    EM330
+ 7                        EM Electronics                      N/A          Sep. 21, 2021    Sep. 20, 2022
+            (30-1000MHz)                   Amplifier
+               Amplifier
+ 8                            全聚达          DLE-161            097          Sep. 21, 2021    Sep. 20, 2022
+           (1GHz-40GHz)
+            Loop Antenna  SCHWARZBEC
+ 9                                       FMZB1519B            014          Sep. 21, 2021    Sep. 20, 2022
+           (9KHz-30MHz)         K
+              RF cables1
+10                             N/A       9kHz-30MHz           N/A          Sep. 21, 2021    Sep. 20, 2022
+           (9kHz-30MHz)
+              RF cables2
+ 11                            N/A       30MHz-1GHz           N/A          Sep. 21, 2021    Sep. 20, 2022
+           (30MHz-1GHz)
+              RF cables3
+12                             N/A       1GHz-40GHz           N/A          Sep. 21, 2021    Sep. 20, 2022
+           (1GHz-40GHz)
+13        CMW500 Test             R&S      CMW500           106504         Sep. 21, 2021    Sep. 20, 2022
+           ESG Signal
+14                               Agilent    E4421B       GB40051203        Sep. 21, 2021    Sep. 20, 2022
+           Generator
+15       Signal Generator        Agilent    N5182A       MY47420215        Sep. 21, 2021    Sep. 20, 2022
+16      D.C. Power Supply        LongWei   TPR-6405D             \                 \               \
+17          Software              Frad      EZ-EMC        FA-03A2 RE               \               \
+
+     Conduction Test equipment
+
+           Kind of
+Item                        Manufacturer   Type No.     Serial No.      Last calibration   Calibrated until
+          Equipment
+ 1           LISN                R&S       ENV216        101471         Sep. 21, 2021       Sep. 20, 2022
+                                                       E185040014
+ 2           LISN           CYBERTEK       EM5040A                      Sep. 21, 2021       Sep. 20, 2022
+                                                           9
+ 3        Test Cable              N/A        C01           N/A          Sep. 21, 2021       Sep. 20, 2022
+ 4        Test Cable              N/A        C02           N/A          Sep. 21, 2021       Sep. 20, 2022
+           EMI Test
+ 5                               R&S        ESRP3        101946         Sep. 21, 2021       Sep. 20, 2022
+           Receiver
+ 6     Absorbing Clamp            DZ       ZN23201         N/A          Sep. 21, 2021       Sep. 20, 2022
+                                                                          Project No.: ZKT-210928L5168E
+                                                                                            Page 12 of 32
+4. EMC EMISSION TEST
+
+4.1 CONDUCTED EMISSION MEASUREMENT
+
+
+    Test Requirement:        FCC Part15 C Section 15.207
+
+    Test Method:             ANSI C63.10:2013
+
+    Test Frequency Range: 150KHz to 30MHz
+
+    Receiver setup:          RBW=9KHz, VBW=30KHz, Sweep time=auto
+
+
+ 4.1.1 POWER LINE CONDUCTED EMISSION Limits
+
+
+                                       Limit (dBuV)
+     FREQUENCY (MHz)                Quas                         Standard
+                                                   Average
+                                    -peak
+           0.15 -0.5              66 - 56 *        56 - 46 *        FCC
+           0.50 -5.0                56.00             46.00         FCC
+           5.0 -30.0                60.00             50.00         FCC
+
+
+        Note:
+           (1) *Decreases with the logarithm of the frequency.
+
+ 4.1.2 TEST PROCEDURE
+  a. The EUT was placed 0.8 meters from the horizontal ground plane with EUT being connected to the
+      power mains through a line impedance stabilization network (LISN). All other support equipments
+      powered from additional LISN(s). The LISN provide 50 Ohm/ 50uH of coupling impedance for the
+      measuring instrument.
+  b. Interconnecting cables that hang closer than 40 cm to the ground plane shall be folded back
+      and forth in the center forming a bundle 30 to 40 cm long.
+   c. I/O cables that are not connected to a peripheral shall be bundled in the center. The end of the
+      cable may be terminated, if required, using the correct terminating impedance. The overall
+      length shall not exceed 1 m.
+  d. LISN at least 80 cm from nearest part of EUT chassis.
+  e. For the actual test configuration, please refer to the related Item –EUT Test Photos.
+
+ 4.1.3 DEVIATION FROM TEST STANDARD
+ No deviation
+                                                                                 Project No.: ZKT-210928L5168E
+                                                                                                   Page 13 of 32
+4.1.4 TEST SETUP
+                        V e r tic a l R e fe r e n c e
+                        G r o u n d P la n e                                               T e s t R e c e iv e r
+
+
+                         EUT
+       40cm
+
+
+
+
+                                                         80cm
+        L IS N
+
+
+
+
+                                                                       H o r iz o n ta l R e fe r e n c e
+                                                                        G r o u n d P la n e
+
+         N o te : 1 .S u p p o r t u n its w e r e c o n n e c te d to s e c o n d L IS N .
+                  2 .B o th o f L IS N s ( A M N ) a r e 8 0 c m fr o m E U T a n d a t le a s t 8 0
+          cm         fr o m o th e r u n its a n d o th e r m e ta l p la n e s
+             s u p p o r t. u n its .
+
+
+
+
+4.1.5 EUT OPERATING CONDITIONS
+The EUT was configured for testing in a typical fashion (as a customer would normally use it). The EUT has
+been programmed to continuously transmit during test. This operating condition was tested and used to
+collect the included data.
+                                                     Project No.: ZKT-210928L5168E
+                                                                       Page 14 of 32
+4.1.6 TEST RESULTS
+
+Temperature：     26℃            Relative Humidity：          54%
+Pressure：        101kPa         Phase :                     L
+Test Voltage ：   AC 120V/60Hz
+
+
+
+
+N/A
+                                                     Project No.: ZKT-210928L5168E
+                                                                       Page 15 of 32
+
+
+Temperature：     26℃            Relative Humidity：          54%
+Pressure：        101kPa         Phase :                     N
+Test Voltage ：   AC 120V/60Hz
+
+
+
+N/A
+                                                                           Project No.: ZKT-210928L5168E
+                                                                                             Page 16 of 32
+4.2 RADIATED EMISSION MEASUREMENT
+
+
+    Test Requirement:          FCC Part15 C Section 15.209
+
+    Test Method:               ANSI C63.10:2013
+
+    Test Frequency Range:      9kHz to 25GHz
+
+    Test site:                 Measurement Distance: 3m
+
+    Receiver setup:                Frequency             Detector      RBW           VBW       Value
+
+                                  9KHz-150KHz         Quasi-peak      200Hz         600Hz    Quasi-peak
+
+                                 150KHz-30MHz         Quasi-peak       9KHz         30KHz    Quasi-peak
+
+                                  30MHz-1GHz          Quasi-peak      100KHz        300KHz   Quasi-peak
+
+                                                          Peak         1MHz         3MHz       Peak
+                                  Above 1GHz
+                                                          Peak         1MHz          10Hz     Average
+
+
+ 4.2.1 RADIATED EMISSION LIMITS
+       Frequencies                   Field Strength                 Measurement Distance
+          (MHz)                     (micorvolts/meter)                    (meters)
+       0.009~0.490                    2400/F(KHz)                             300
+       0.490~1.705                   24000/F(KHz)                             30
+       1.705~30.0                          30                                 30
+          30~88                            100                                 3
+         88~216                            150                                 3
+         216~960                           200                                 3
+        Above 960                          500                                 3
+
+ The field strength of emissions from intentional radiators operated within these frequency bands
+ shall comply with the following:
+
+
+
+
+      LIMITS OF RADIATED EMISSION MEASUREMENT
+
+
+                                                  Limit (dBuV/m) (at 3M)
+     FREQUENCY (MHz)
+                                          PEAK                             AVERAGE
+         Above 1000                         74                                     54
+       Notes:
+           (1) The limit for radiated test was performed according to FCC PART 15C.
+                                                                         Project No.: ZKT-210928L5168E
+                                                                                           Page 17 of 32
+          (2) The tighter limit applies at the band edges.
+          (3) Emission level (dBuV/m)=20log Emission level (uV/m).
+
+4.2.2 TEST PROCEDURE
+ a. The measuring distance of at 3 m shall be used for measurements at frequency up to 25GHz. For
+     frequencies above 1GHz, any suitable measuring distance may be used.
+ b. The EUT was placed on the top of a rotating table 0.8 meters above the ground at a 3 meter
+     semi-chamber test. The table was rotated 360 degrees to determine the position of the highest
+     radiation.
+ c. The height of the equipment or of the substitution antenna shall be 0.8m; above 1GHz, the height was
+     1.5m, the height of the test antenna shall vary between 1 m to 4 m. Both horizontal and vertical
+     polarizations of the antenna are set to make the measurement.
+ d. The initial step in collecting conducted emission data is a spectrum analyzer peak detector mode
+     pre-scanning the measurement frequency range. Significant peaks are then marked and then Quasi
+     Peak detector mode re-measured.
+ e. If the Peak Mode measured value compliance with and lower than Quasi Peak Mode Limit, the EUT
+     shall be deemed to meet QP Limits and then no additional QP Mode measurement performed.
+  f. For the actual test configuration, please refer to the related Item –EUT Test Photos.
+ g. For the radiated emission test above 1GHz:
+    Place the measurement antenna away from each area of the EUT determined to be a source of
+    emissions at the specified measurement distance, while keeping the measurement antenna aimed at
+    the source of emissions at each frequency of significant emissions, with polarization oriented for
+    maximum response.
+    The measurement antenna may have to be higher or lower than the EUT, depending on the radiation
+    pattern of the emission and staying aimed at the emission source for receiving the maximum signal. The
+    final measurement antenna elevation shall be that which maximizes the emissions. The measurement
+    antenna elevation for maximum emissions shall be restricted to a range of heights of from 1 m to 4 m
+    above the ground or reference ground plane.
+    Note:
+   Both horizontal and vertical antenna polarities were tested
+   and performed pretest to three orthogonal axis. The worst case emissions were reported
+
+4.2.3 DEVIATION FROM TEST STANDARD
+No deviation
+
+
+4.2.4 TEST SETUP
+（A）Radiated Emission Test-Up Frequency Below 30MHz
+                                                                        Project No.: ZKT-210928L5168E
+                                                                                          Page 18 of 32
+（B）Radiated Emission Test-Up Frequency 30MHz~1GHz
+
+
+
+
+（C）Radiated Emission Test-Up Frequency Above 1GHz
+
+
+
+
+4.2.5 EUT OPERATING CONDITIONS
+The EUT tested system was configured as the statements of 2.4 Unless otherwise a special operating
+condition is specified in the follows during the testing.
+
+4.2.6 TEST RESULTS (Between 9KHz – 30 MHz)
+
+
+  The emission from 9 kHz to 30MHz was pre-tested and found the result was 20dB lower than the limit,
+  and according to 15.31(o) & RSS-Gen 6.13, the test result no need to reported.
+                                                Project No.: ZKT-210928L5168E
+                                                                  Page 19 of 32
+Between 30MHz – 1GHz
+
+Temperature:     26℃       Relative Humidity:    54%
+Pressure:        101 kPa   Polarization:         Horizontal
+Test Voltage:    DC 3V
+                                                                              Project No.: ZKT-210928L5168E
+                                                                                                Page 20 of 32
+
+Temperature:         26℃                                 Relative Humidity:     54%
+Pressure:            101kPa                              Polarization:          Vertical
+Test Voltage:        DC 3V
+
+
+
+
+Remarks:
+1.Final Level =Receiver Read level + Antenna Factor + Cable Loss – Preamplifier Factor
+2.The emission levels of other frequencies are very lower than the limit and not show in test report.
+                                                               Project No.: ZKT-210928L5168E
+                                                                                 Page 21 of 32
+
+Peak value:2.4G
+               Read     Antenna   Cable   Preamp                            Over
+Frequency                                             Level    Limit Line
+               Level     Factor   Loss     Factor                           Limit    polarization
+  (MHz)                                             (dBuV/m)   (dBuV/m)
+              (dBuV)     (dB/m)    (dB)     (dB)                            (dB)
+   2407       105.60     22.55    3.25     33.45     97.95        114       -16.05     Vertical
+
+   2407       104.24     22.55    3.25     33.45     96.59        114       -17.41   Horizontal
+
+   2440       103.45     23.05    3.36     33.15     96.71        114       -17.29     Vertical
+
+   2440       102.47     23.05    3.36     33.15     95.73        114       -18.27   Horizontal
+
+   2473       100.67     23.57    3.67     33.68     94.23        114       -19.77     Vertical
+
+   2473        99.86     23.57    3.67     33.68     93.42        114       -20.58   Horizontal
+
+
+Average value: 2.4G
+                Read    Antenna   Cable   Preamp                            Over
+Frequency                                             Level    Limit Line
+                Level    Factor   Loss     Factor                           Limit    polarization
+  (MHz)                                             (dBuV/m)   (dBuV/m)
+               (dBuV)    (dB/m)    (dB)     (dB)                            (dB)
+   2407        89.54     22.55    3.25     33.45     81.89        94        -12.11     Vertical
+
+   2407        88.83     22.55    3.25     33.45     81.18        94        -12.82   Horizontal
+
+   2440        87.56     23.05    3.36     33.15     80.82        94        -13.18     Vertical
+
+   2440        85.47     23.05    3.36     33.15     78.73        94        -15.27   Horizontal
+
+   2473        83.42     23.57    3.67     33.68     76.98        94        -17.02     Vertical
+
+   2473        81.26     23.57    3.67     33.68     74.82        94        -19.18   Horizontal
+                                                                          Project No.: ZKT-210928L5168E
+                                                                                            Page 22 of 32
+
+     1GHz~25GHz
+                     Meter    Pre-ampli     Cable   Antenna    Emission
+Polar   Frequency                                                           Limits     Margin    Detector
+                    Reading      fier       Loss     Factor     Level
+(H/V)                                                                                             Type
+          (MHz)     (dBuV)       (dB)        (dB)     (dB)    (dBuV/m)    (dBuV/m)      (dB)
+                                           Low Channel:2407MHz
+ V       4814.00     55.36      30.55        5.77    24.66     55.24        74.00      -18.76       Pk
+ V       4814.00     45.39      30.55        5.77    24.66     45.27        54.00       -8.73       AV
+ V       7221.00     50.19      30.33        6.32    24.55     50.73        74.00      -23.27       Pk
+ V       7221.00     40.85      30.33        6.32    24.55     41.39        54.00      -12.61       AV
+ V       9628.00     45.86      30.85        7.45    24.69     47.15        74.00      -26.85       Pk
+ V       9628.00     35.44      30.85        7.45    24.69     36.73        54.00      -17.27       AV
+ V      12035.00     40.25      31.02        8.99    25.57     43.79        74.00      -30.21       Pk
+ V      12035.00     30.28      31.02        8.99    25.57     33.82        54.00      -20.18       AV
+ H       4814.00     55.46      30.55        5.77    24.66     55.34        74.00      -18.66       Pk
+ H       4814.00     45.79      30.55        5.77    24.66     45.67        54.00       -8.33       AV
+ H       7221.00     50.16      30.33        6.32    24.55     50.70        74.00      -23.30       Pk
+ H       7221.00     40.35      30.33        6.32    24.55     40.89        54.00      -13.11       AV
+ H       9628.00     45.58      30.85        7.45    24.69     46.87        74.00      -27.13       Pk
+ H       9628.00     35.65      30.85        7.45    24.69     36.94        54.00      -17.06       AV
+ H      12035.00     40.26      31.02        8.99    25.57     43.80        74.00      -30.20       Pk
+ H      12035.00     30.22      31.02        8.99    25.57     33.76        54.00      -20.24       AV
+
+                     Meter    Pre-ampli     Cable   Antenna   Emission
+        Frequency                                                           Limits     Margin
+Polar               Reading      fier       Loss     Factor    Level                             Detector
+(H/V)                                                                                             Type
+         (MHz)      (dBuV)      (dB)        (dB)     (dB)     (dBuV/m)    (dBuV/m)      (dB)
+                                          Middle Channel:2440MHz
+ V       4880.00     55.36     30.55         5.77    24.66     55.24        74.00      -18.76       Pk
+ V       4880.00     45.55     30.55         5.77    24.66     45.43        54.00       -8.57       AV
+ V       7320.00     50.19     30.33         6.32    24.55     50.73        74.00      -23.27       Pk
+ V       7320.00     40.26     30.33         6.32    24.55     40.80        54.00      -13.20       AV
+ V       9760.00     45.57     30.85         7.45    24.69     46.86        74.00      -27.14       Pk
+ V       9760.00     35.63     30.85         7.45    24.69     36.92        54.00      -17.08       AV
+ V      12200.00     40.28     31.02         8.99    25.57     43.82        74.00      -30.18       Pk
+ V      12200.00     30.26     31.02         8.99    25.57     33.80        54.00      -20.20       AV
+ H       4880.00     55.19     30.55         5.77    24.66     55.07        74.00      -18.93       Pk
+ H       4880.00     45.36     30.55         5.77    24.66     45.24        54.00       -8.76       AV
+ H       7320.00     50.28     30.33         6.32    24.55     50.82        74.00      -23.18       Pk
+ H       7320.00     40.28     30.33         6.32    24.55     40.82        54.00      -13.18       AV
+ H       9760.00     45.67     30.85         7.45    24.69     46.96        74.00      -27.04       Pk
+ H       9760.00     35.79     30.85         7.45    24.69     37.08        54.00      -16.92       AV
+ H      12200.00     40.39     31.02         8.99    25.57     43.93        74.00      -30.07       Pk
+ H      12200.00     30.44     31.02         8.99    25.57     33.98        54.00      -20.02       AV
+
+                     Meter    Pre-ampli     Cable   Antenna    Emission
+Polar   Frequency                                                            Limits    Margin    Detector
+                    Reading      fier       Loss     Factor     Level
+(H/V)                                                                                             Type
+         (MHz)      (dBuV)      (dB)         (dB)     (dB)    (dBuV/m)     (dBuV/m)      (dB)
+                                          High Channel:2473MHz
+ V       4946.00     55.76      30.55        5.77   24.66      55.64         74.00      -18.36      Pk
+ V       4946.00     45.39      30.55        5.77   24.66      45.27         54.00       -8.73      AV
+ V       7419.00     50.29      30.33        6.32   24.55      50.83         74.00      -23.17      Pk
+ V       7419.00     40.28      30.33        6.32   24.55      40.82         54.00      -13.18      AV
+ V       9892.00     45.85      30.85        7.45   24.69      47.14         74.00      -26.86      Pk
+                                                                          Project No.: ZKT-210928L5168E
+                                                                                             Page 23 of 32
+ V       9892.00      35.54      30.85      7.45     24.69       36.83       54.00       -17.17      AV
+ V      12365.00      40.25      31.02      8.99     25.57       43.79       74.00       -30.21      Pk
+ V      12365.00      30.25      31.02      8.99     25.57       33.79       54.00       -20.21      AV
+ H       4946.00      55.88      30.55      5.77     24.66       55.76       74.00       -18.24      Pk
+ H       4946.00      45.58      30.55      5.77     24.66       45.46       54.00        -8.54      AV
+ H       7419.00      50.49      30.33      6.32     24.55       51.03       74.00       -22.97      Pk
+ H       7419.00      40.16      30.33      6.32     24.55       40.70       54.00       -13.30      AV
+ H       9892.00      45.86      30.85      7.45     24.69       47.15       74.00       -26.85      Pk
+ H       9892.00      35.58      30.85      7.45     24.69       36.87       54.00       -17.13      AV
+ H      12365.00      40.29      31.02      8.99     25.57       43.83       74.00       -30.17      Pk
+ H      12365.00      30.25      31.02      8.99     25.57       33.79       54.00       -20.21      AV
+
+Remark:
+1. Emission Level = Meter Reading + Antenna Factor + Cable Loss – Pre-amplifier,
+   Margin= Emission Level - Limit
+2. If peak below the average limit, the average emission was no test.
+3. The amplitude of spurious emissions which are attenuated by more than 20dB below the permissible value
+   has no need to be reported.
+                                                                            Project No.: ZKT-210928L5168E
+                                                                                              Page 24 of 32
+5. BANDWIDTH OF FREQUENCY BAND EDGE
+
+ 5.1 TEST REQUIREMENT:
+        Test Requirement:          FCC Part15 C Section 15.209 and 15.205
+        Test Method:               ANSI C63.10: 2013
+
+        Test Frequency Range:      All of the restrict bands were tested, only the worst band’s (2310MHz
+                                   to 2500MHz) data was showed.
+        Test site:                 Measurement Distance: 3m
+
+        Receiver setup:              Frequency        Detector       RBW       VBW            Value
+
+                                        Above          Peak         1MHz       3MHz           Peak
+                                        1GHz          Average       1MHz       3MHz         Average
+
+
+
+ Emissions radiated outside of the specified frequency bands, except for harmonics, shall be
+ attenuated by at least 50 dB below the level of the fundamental or to the general radiated emission limits in
+ § 15.209, whichever is the lesser attenuation
+
+ 5.2 TEST PROCEDURE
+ Above 1GHz test procedure as below:
+  a. 1. The EUT was placed on the top of a rotating table 1.5 meters above the ground at a 3 meter camber.
+      The table was rotated 360 degrees to determine the position of the highest radiation.
+  b. The EUT was set 3 meters away from the interference-receiving antenna, which was mounted on the
+      top of a variable-height antenna tower.
+   c. The antenna height is varied from one meter to four meters above the ground to determine the
+      maximum value of the field strength. Both horizontal and vertical polarizations of the antenna are set to
+      make the measurement.
+  d. For each suspected emission, the EUT was arranged to its worst case and then the antenna was tuned
+      to heights from 1 meter to 4 meters and the rota table was turned from 0 degrees to 360 degrees to find
+      the maximum reading.
+  e. The test-receiver system was set to Peak Detect Function and Specified Bandwidth with Maximum Hold
+      Mode.
+   f. If the emission level of the EUT in peak mode was 10dB lower than the limit specified, then testing could
+      be stopped and the peak values of the EUT would be reported. Otherwise the emissions that did not
+      have 10dB margin would be re-tested one by one using peak, quasi-peak or average method as
+      specified and then reported in a data sheet.
+  g. Test the EUT in the lowest channel, the Highest channel
+     Note:
+     Both horizontal and vertical antenna polarities were tested
+     and performed pretest to three orthogonal axis. The worst case emissions were reported
+
+ 5.3 DEVIATION FROM TEST STANDARD
+ No deviation
+
+
+ 5.4 TEST SETUP
+                                                                       Project No.: ZKT-210928L5168E
+                                                                                         Page 25 of 32
+Radiated Emission Test-Up Frequency Above 1GHz
+
+
+
+
+5.5 EUT OPERATING CONDITIONS
+The EUT tested system was configured as the statements of 2.3 Unless otherwise a special operating
+condition is specified in the follows during the testing.
+                                                                       Project No.: ZKT-210928L5168E
+                                                                                         Page 26 of 32
+ 5.6 TEST RESULT
+
+ Temperature：         26 ℃                            Relative Humidity： 54%
+ Pressure：            101 kPa                         Test Voltage ：        DC 3V
+ Test Mode ：          TX Mode
+                                      2407MHz Horizontal
+                                           Peak value:
+             Read       Antenna   Cable     Preamp                                  Over
+Frequency                                                  Level    Limit Line
+             Level       Factor   Loss       Factor                                 Limit   Polarization
+ (MHz)                                                   (dBuV/m)   (dBuV/m)
+             (dBuV)      (dB/m)   (dB)        (dB)                                  (dB)
+  2310       56.58       21.25    3.26       33.14         47.95       74        -26.05     Horizontal
+  2400       54.25       21.75    3.54       33.42         46.12       74        -27.88     Horizontal
+  2310       52.36       21.25    3.26       33.14         43.73       74        -30.27       Vertical
+  2400       50.17       21.75    3.54       33.42         42.04       74        -31.96       Vertical
+
+
+                                          Average value:
+             Read       Antenna   Cable     Preamp                                  Over
+Frequency                                                  Level    Limit Line
+             Level       Factor   Loss       Factor                                 Limit   Polarization
+ (MHz)                                                   (dBuV/m)   (dBuV/m)
+             (dBuV)      (dB/m)   (dB)        (dB)                                  (dB)
+  2310       45.54       21.25    3.26       33.14         36.91       54        -17.09     Horizontal
+  2400       43.25       21.75    3.54       33.42         35.12       54        -18.88     Horizontal
+  2310       40.18       21.25    3.26       33.14         31.55       54        -22.45       Vertical
+  2400       38.16       21.75    3.54       33.42         30.03       54        -23.97       Vertical
+                                                                            Project No.: ZKT-210928L5168E
+                                                                                              Page 27 of 32
+
+  Temperature：          26 ℃                               Relative Humidity： 54%
+  Pressure：             101 kPa                            Test Voltage ：        DC 3V
+  Test Mode ：           TX Mode
+
+                                                2473MHz
+                                               Peak value:
+               Read       Antenna     Cable      Preamp                                  Over
+Frequency                                                      Level     Limit Line
+               Level       Factor      Loss       Factor                                 Limit   Polarization
+  (MHz)                                                       (dBuV/m)   (dBuV/m)
+               (dBuV)      (dB/m)      (dB)        (dB)                                  (dB)
+  2483.5       55.85       22.12       3.65       33.54        48.08        74        -25.92       Horizontal
+   2500        54.16       22.35       3.98       33.27        47.22        74        -26.78       Horizontal
+  2483.5       53.85       22.12       3.65       33.54        46.08        74        -27.92        Vertical
+   2500        51.26       22.35       3.98       33.27        44.32        74        -29.68        Vertical
+                                              Average value:
+               Read       Antenna     Cable      Preamp                                  Over
+Frequency                                                      Level     Limit Line
+               Level       Factor      Loss       Factor                                 Limit   Polarization
+  (MHz)                                                       (dBuV/m)   (dBuV/m)
+               (dBuV)      (dB/m)      (dB)        (dB)                                  (dB)
+  2483.5       42.63       22.12       3.65       33.54        34.86        54        -19.14       Horizontal
+   2500        40.28       22.35       3.98       33.27        33.34        54        -20.66       Horizontal
+  2483.5       38.46       22.12       3.65       33.54        30.69        54        -23.31        Vertical
+   2500        36.42       22.35       3.98       33.27        29.48        54        -24.52        Vertical
+Remark: Final Level =Receiver Read level + Antenna Factor + Cable Loss – Preamplifier Factor
+        All of the restriction bands were tested, and only the data of worst case was exhibited.
+                                                                            Project No.: ZKT-210928L5168E
+                                                                                              Page 28 of 32
+
+
+6. CHANNEL BANDWIDTH
+
+
+     Test Requirement:              FCC Part15 C Section 15.249 (a)(2)
+
+     Test Method:                   ANSI C63.10: 2013
+
+ 6.1 APPLIED PROCEDURES / LIMIT
+
+                                      FCC Part15 (15.249) , Subpart C
+                                                           Frequency Range
+                 Section              Test Item                                       Result
+                                                                 (MHz)
+            15.249(a)(2)             Bandwidth                2400-2483.5             PASS
+
+
+ 6.2 TEST PROCEDURE
+
+
+ 1. Set resolution bandwidth (RBW) = 1-5% or DTS BW, not to exceed 100 kHz.
+ 2. Set the video bandwidth (VBW) ≥ 3 x RBW.
+ 3. Detector = Peak.
+ 4. Trace mode = max hold.
+ 5. Sweep = auto couple.
+ 6. Allow the trace to stabilize.
+ 7. Measure the maximum width of the emission that is constrained by the frequencies associated with the
+ two outermost amplitude points (upper and lower) that are attenuated by 6 dB relative to the maximum level
+ measured in the fundamental emission.
+
+
+ 6.3 DEVIATION FROM STANDARD
+ No deviation.
+
+ 6.4 TEST SETUP
+
+
+
+
+ 6.5 EUT OPERATION CONDITIONS
+ The EUT tested system was configured as the statements of 2.4 Unless otherwise a special operating
+ condition is specified in the follows during the testing.
+                                                               Project No.: ZKT-210928L5168E
+                                                                                 Page 29 of 32
+
+6.6 TEST RESULTS
+
+
+Temperature：      26℃                         Relative Humidity：    54%
+Test Mode ：       GFSK                        Test Voltage ：        DC 3V
+
+
+               Test channel   Channel Bandwidth (MHz)              Result
+                 Lowest               7.715
+                 Middle               8.187                        Pass
+                 Highest              6.838
+
+
+                                         CH 01
+       Project No.: ZKT-210928L5168E
+                         Page 30 of 32
+
+
+CH20
+
+
+
+
+CT40
+                                                                                      Project No.: ZKT-210928L5168E
+                                                                                                        Page 31 of 32
+
+
+
+
+7.ANTENNA REQUIREMENT
+
+
+Standard requirement:                   FCC Part15 C Section 15.203
+15.203 requirement:
+An intentional radiator shall be designed to ensure that no antenna other than that furnished by the responsible party shall
+be used with the device. The use of a permanently attached antenna or of an antenna that uses a unique coupling to the
+intentional radiator, the manufacturer may design the unit so that a broken antenna can be replaced by the user, but the
+use of a standard antenna jack or electrical connector is prohibited.
+EUT Antenna:
+The antennas are internal permanent antenna, the best case gain of the antennas are0dBi, reference to the appendix II for
+details
+                                                            Project No.: ZKT-210928L5168E
+                                                                              Page 32 of 32
+
+
+
+
+8. TEST SETUP PHOTO
+
+    Reference to the appendix I for details.
+
+9. EUT CONSTRUCTIONAL DETAILS
+
+    Reference to the appendix II for details.
+
+
+
+                                ※※※※※ END OF REPORT ※※※※※
+EUT TEST PHOTO
+EUT PHOTO(External Photos)
+

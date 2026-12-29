@@ -1,0 +1,8 @@
+# Delegation record
+Google Antigravity agy.exe --help verified local project access, --add-dir, --agent, --mode plan/auto/accept-edits, --print with timeout, text/json/stream-json, --continue and --conversation. No dedicated per-job background/stop flag in help. Used separately monitored shell sessions, embedded server and finite timeouts.
+- A FCC texts → research/fcc_analysis.md and B public component sheets → research/component_datasheets.md ran concurrently. Both reported command permission denied despite exit 0. No output credited. No broad permission override.
+- A retry with declaration text and test p8 summary inline → research/agy_note.md via stdout. Completed. Model list checked against declaration. Accepted TX distinction by direct comparison. No inference about signature from extraction. Lead independently authored research notes.
+- C and D handled locally by lead with Python and PowerShell given command restriction. Photo dimensions and hashes recorded. No outstanding agent jobs.
+
+- Second pass used bounded agy print jobs with inline material. Initial review in research/agy_review.md predates the Helium restriction. Helium Medium returned the pin comparison and overview draft. The repeated Pin column initially confused the import, so the review used field positions. Helium Low drafted the unsent manufacturer inquiry. Corrected board color versus header color.
+- Helium XHigh drafted the second-pass and programming notes. Independently checked net counts, corrected the six new terminal identities and revised the decision using new macro evidence. Old drafts in research/pass2 are historical only. The new photo round was handled locally. No delegation remains running.

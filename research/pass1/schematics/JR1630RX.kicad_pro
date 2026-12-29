@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "filename": "JR1630RX.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "76f48b53-5f33-5a95-96b0-416df0a5f364",
+      "Root"
+    ],
+    [
+      "bfcbf89b-f1ab-5afb-95bf-593211775e41",
+      "power_supply"
+    ],
+    [
+      "6c696dd0-7f4c-59b9-bd31-10b635a1c567",
+      "control_logic"
+    ],
+    [
+      "39e6f22a-5406-5f5a-be9b-1e4a39c0674e",
+      "rf_section"
+    ],
+    [
+      "ba9e8e96-2653-5b13-9dba-15e6bc0f9d5b",
+      "motor_driver"
+    ],
+    [
+      "01b67a32-1057-572c-b889-e11759346038",
+      "relay_section"
+    ]
+  ]
+}

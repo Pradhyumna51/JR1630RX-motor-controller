@@ -1,0 +1,37 @@
+Finding,Type,Supporting evidence,Source file or photograph,Source URL or datasheet,Confidence,Required verification
+JR1630RX,observation,printed near M1,IMG_3627.HEIC,local,CONFIRMED,none for model
+20170811,observation,date by M1,IMG_3652.HEIC,local,HIGH,case revision
+Family claim includes JR1630RX,document,model statement,Family Declaration.pdf,local p1,CONFIRMED,scope limited
+Filed PCB differs,comparison,seven switches and TX text vs blades,Internal Photos.pdf and IMG_3627.HEIC,local p2,CONFIRMED,no net transfer
+Three TX channels,document,2407 2440 2473 MHz,Test Report.pdf,local pp8-9,CONFIRMED,receiver unknown
+U1 unknown 14 leads,observation,blank face and dot,IMG_3636.HEIC and IMG_3641.HEIC,local,CONFIRMED,macro
+U1 likely host,inference,radio needs host and U1 near input fanout,IMG_3633.HEIC,XN297L.pdf,MEDIUM,SPI continuity
+U1 to R8 and R10,inference,short front tracks from 13 and 11,IMG_3641.HEIC,local,MEDIUM,confirm direct ends and rail role
+U2 XN297LBW,observation,legible package,IMG_3633.HEIC,XN297L.pdf,CONFIRMED,none for code
+U2 SOP8 functions,document,Table 2-2,XN297L.pdf,https://www.panchip.com/static/upload/file/20220915/1663227068200329.pdf,CONFIRMED,board endpoints
+16 MHz design,document,Fig 9-2,XN297L.pdf,printed p34,CONFIRMED,compare IMG_3650
+Y1 clocks U2,inference,C12 C13 R6 near pins 5 and 6,IMG_3636.HEIC,XN297L.pdf,MEDIUM,trace network
+Edge RF wire,inference,wire near radio corner,IMG_3631.HEIC and IMG_3633.HEIC,local,MEDIUM,follow U2.8
+U3 regulator candidate,inference,tab and C2 C3,IMG_3633.HEIC,local,MEDIUM,check all pads
+U4 TA6586,observation,legible mark,IMG_3651.HEIC,TA6586.pdf,CONFIRMED,load wiring
+U4 truth table,document,table page 1,TA6586.pdf,https://components101.com/sites/default/files/component_datasheet/ta6586-datasheet.pdf,CONFIRMED,only if correct device
+U4 output pairs to white,inference,paired broad copper,IMG_3628.HEIC and IMG_3642.HEIC,local,HIGH,procedure 5
+U1 8 and 7 to R14 and R15,inference,via geometry,IMG_3636.HEIC and IMG_3642.HEIC,local,MEDIUM,procedure 6
+JK1 SARM-S-112D4,observation,full case legend,IMG_3640.HEIC,SARM.pdf,CONFIRMED,rest check
+JK2 same part,inference,similar faint legend,IMG_3627.HEIC and IMG_3638.HEIC,SARM.pdf,HIGH,confirm suffix
+Relay coil 180 ohm Form C,document,ordering and bottom view,SARM.pdf,https://www.sanyourelay.ca/public/products/pdf/SARM.pdf,CONFIRMED,procedure 7
+Relay commons to M1,inference,pours to different blades,IMG_3642.HEIC,SARM.pdf,MEDIUM,procedure 8
+Q2 Q3 coil switches,inference,two discrete stages beside diode pair,IMG_3633.HEIC and IMG_3642.HEIC,local,MEDIUM,trace each coil
+Q4 switch D1 diode,inference,sink and lead patterns,IMG_3627.HEIC and IMG_3642.HEIC,local,MEDIUM,marks and procedure 9
+J1 seven positions,observation,red header and legends,IMG_3634.HEIC and IMG_3639.HEIC and IMG_3640.HEIC,local,CONFIRMED,harness orientation
+P1 polarity signs,observation,plus and minus print,IMG_3627.HEIC,local,CONFIRMED,vehicle rating unknown
+F1 branch,inference,copper around J1 top land,IMG_3642.HEIC,local,HIGH,procedure 2
+Optional unpopulated sites,observation,bare patterned pads,IMG_3637.HEIC,local,HIGH,do not populate
+No fault established,assessment,photos lack measurements,photos.tsv,local,CONFIRMED,symptoms and tests required
+U1 surface,observation,14 leads dot no legible code,IMG_3644.HEIC,local,CONFIRMED,factory part ID
+U3 top,observation,7530M,IMG_3656.HEIC,local,HIGH,manufacturer
+M_LOGIC,inference,U3 right toward U1.1 and C3 upper,IMG_3643.HEIC and IMG_3656.HEIC,local,MEDIUM,verify individual pads
+M_FILTER,inference,C3 lower and C7 to C9 left,IMG_3647.HEIC and IMG_3648.HEIC,local,MEDIUM,verify each independently
+Y1 apparent 16.000,observation,can inscription,IMG_3650.HEIC,XN297L.pdf p34,HIGH,verify net
+Edge deposits,observation,green and reddish surface below Q1,IMG_3648.HEIC and IMG_3649.HEIC,local,HIGH,inspect under magnification
+D2 D4,observation,M4 STC,IMG_3655.HEIC,local,HIGH,verify connections
